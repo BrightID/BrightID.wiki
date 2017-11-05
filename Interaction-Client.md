@@ -12,7 +12,7 @@ When you meet up with someone face-to-face, you can record this fact in Brightsi
 
 Open Brightside and hit "record." You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to record an option description of the interaction. If everything looks o.k., hit "confirm." If something looks wrong, hit "cancel" and start again.
 
-## Review your Contacts
+## Reviewing your Contacts
 
 You should periodically review your contacts to make sure each person is someone you trust and are capable of meeting face-to-face; and that each contact appears only once. If there's a duplicate in your contacts, arrange a face-to-face meeting with the person to see which contact comes up and delete the other one. If you can't meet face-to-face, you should delete a contact.
 
