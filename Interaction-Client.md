@@ -22,4 +22,4 @@ Reviewing your contacts regularly helps keep the network free of duplicate accou
 
 ## Authorizing other Applications
 
-You can use Brightside to grant other applications the ability to verify you as a unique individual.  They don't have access to your name and image or the names and images in your contact book, but they do have to ability to connect your unique identity to any of the information you submit while using their application.
+You can use Brightside to grant other applications the ability to verify you as a unique individual.  They don't have access to your name and image or the names and images in your contact book, but they do have the ability to connect your unique identity to any of the information you submit while using their application.
