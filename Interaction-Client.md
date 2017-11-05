@@ -18,7 +18,7 @@ You should review your contacts to make sure each person is someone you trust. T
 
 If one of your contacts is marked as being on a watch list (yellow caution icon), you should follow the link to read why one or more members in the network believe you should remove that contact. It could be because analyzing the network has shown them to be harboring duplicate accounts.
 
-Reviewing your contacts regularly helps secure the network from duplicate accounts and allows apps that depend on Brightside to provide better service.
+Reviewing your contacts regularly helps secure the network from duplicate accounts and allows applications that depend on Brightside to provide better service.
 
 ## Authorizing other Applications
 
