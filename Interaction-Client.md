@@ -1,5 +1,25 @@
-The Brightside interaction client runs on mobile devices and records face-to-face interactions. These interactions form the basis for establishing someone's uniqueness.
+## Introduction
+
+The Brightside interaction client runs on mobile devices and records face-to-face interactions.
+
+## Getting Started
+
+When you first run Brightside, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books.
+
+## Recording an Interaction
+
+When you meet up with someone face-to-face, you can record this fact in Brightside. Recording interactions helps verify your status as a unique individual for other applications.
+
+Open Brightside and hit "record." You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to record an option description of the interaction. If everything looks o.k., hit "confirm." If something looks wrong, hit "cancel" and start again.
+
+## Review your Contacts
+
+You should periodically review your contacts to make sure each person is someone you trust and are capable of meeting face-to-face; and that each contact appears only once. If there's a duplicate in your contacts, arrange a face-to-face meeting with the person to see which contact comes up and delete the other one. If you can't meet face-to-face, you should delete a contact.
+
+If one of your contacts is marked as being on a watch list (yellow caution icon), you should follow the link to read why one or more members in the network believe you should remove that contact. It could be because analyzing the network has shown them to be harboring duplicate accounts.
+
+Reviewing your contacts regularly helps secure the network from duplicate accounts and allows apps that depend on Brightside to provide better service.
+
+## Authorizing other Applications
 
 Individuals use the interaction client to grant third-party applications the right to verify their uniqueness.
-
-When two people record an interaction, they each check the interaction client on their device to see whether they've previously interacted, and if not, record the other person's name. The interaction client signs this event with each person's private key and sends it to a Brightside node to be recorded. Names are stored locally and public keys and signed interactions are sent to Brightside nodes.
