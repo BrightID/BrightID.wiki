@@ -10,10 +10,6 @@ Create an interaction using the data generated from the client. This will propag
 Delete an interaction from the social graph. Either party may choose to delete an interaction by providing their digital signature. This will remove connection from social graph.
 #### rateInteraction
 Rate an interaction on a scale of 1-10. Give parties the ability to rate an interaction based on their own beliefs.
-#### getInteraction
-Get details about any interaction.
-#### getLastInteraction
-Get details about the last interaction of a party by providing their public key. May be useful when initially meeting someone.
 
 ### Contacts
 #### getAllContacts
