@@ -1,5 +1,5 @@
 ## Calls from the Brightside interaction client
-Each request from a user in the system must be signed and timestamped. The timestamp ensures that the if the request is intercepted, it can't be reused.
+Each request must be signed and timestamped. The timestamp ensures that the if the request is intercepted, it can't be reused.
 
 ### Interactions
 Interactions will be similar to a transaction on the Bitcoin blockchain. An interaction will include details about the parties involved (public keys), a UTC timestamp of interaction, and the digital signatures of both parties. Interactions will be generated client-side, and sent to the network for verification.
