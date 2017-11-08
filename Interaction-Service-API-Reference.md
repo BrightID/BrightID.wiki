@@ -24,7 +24,7 @@ Same as getAllContacts, but only return connections that meet the conditions to 
 Query the social graph and return the total number of unique parties.
 
 ### Uniqueness Verification
-####amIUnique
+#### amIUnique
 Retrieve your own uniqueness verification status.
 
 ## Calls From Third Party Applications
