@@ -1,16 +1,14 @@
-## Brightside Service
+### Interactions
 
-### Iteractions
+Interactions will be similar to a transaction on the Bitcoin blockchain. An interaction will include details about the parties involved (public keys), a UTC timestamp of interaction, and the digital signatures of both parties. Interactions will be generated client-side, and sent to the network for verification.
 
-Iteractions will be similar to a transaction on the Bitcoin blockchain. An interaction will include details about the parties involved (public keys), a UTC timestamp of interaction, and the digital signatures of both parties. Interactions will be generated client-side, and sent to the network for verification.
-
-#### createIteraction
+#### createInteraction
 Create an interaction using the data generated from the client. This will propagate interaction to all connected nodes.
-#### deleteIteraction
+#### deleteInteraction
 Delete an interaction from the social graph. Either party may choose to delete interaction by providing their digital signature This will remove connection from social graph.
 #### rateInteraction
 Rate an interaction on a scale of 1-10. Give parties the ability to rate an interaction based on their own beliefs.
-#### getIteraction
+#### getInteraction
 Get details about any interaction.
 #### getLastInteraction
 Get details about the last interaction of a party by providing their public key. May be useful when initially meeting someone.
