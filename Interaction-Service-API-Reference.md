@@ -36,4 +36,4 @@ Return information about the uniqueness of individual by providing a public key.
 Get the rating associated with a public key.
 ### Data Storage
 #### addBiometricData
-Associate biometric data with an public key in the graph. Will only be made available to the third-party providing the information to increase the certainty of uniqueness.
+Associate biometric data with an public key. Will only be made available to the third-party providing the information to increase the certainty of uniqueness.
