@@ -7,7 +7,7 @@ Interactions will be similar to a transaction on the Bitcoin blockchain. An inte
 #### createInteraction
 Create an interaction using the data generated from the client. This will propagate interaction to all connected nodes.
 #### deleteInteraction
-Delete an interaction from the social graph. Either party may choose to delete an interaction by providing their digital signature This will remove connection from social graph.
+Delete an interaction from the social graph. Either party may choose to delete an interaction by providing their digital signature. This will remove connection from social graph.
 #### rateInteraction
 Rate an interaction on a scale of 1-10. Give parties the ability to rate an interaction based on their own beliefs.
 #### getInteraction
