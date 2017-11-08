@@ -5,7 +5,7 @@ Each request must be signed and timestamped. The timestamp ensures that the if t
 Interactions will be similar to a transaction on the Bitcoin blockchain. An interaction will include details about the parties involved (public keys), a UTC timestamp of interaction, and the digital signatures of both parties. Interactions will be generated client-side, and sent to the network for verification.
 
 #### createInteraction
-Create an interaction using the data generated from the client. This will propagate interaction to all connected nodes.
+Create an interaction using the data generated from the client. This will propagate to all connected nodes.
 #### deleteInteraction
 Delete an interaction from the social graph. Either party may choose to delete an interaction by providing their digital signature. This will remove connection from social graph.
 #### rateInteraction
