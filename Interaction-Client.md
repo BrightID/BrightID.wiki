@@ -1,6 +1,6 @@
 ## Introduction
 
-The Brightside interaction client runs on mobile devices and records face-to-face interactions.
+The Brightside interaction client runs on mobile devices and records face-to-face interactions.  By recording these interactions, you build up your contact book, and become verified for different 3rd-party services.  It's important to review your contact book often to protect the network against duplicate accounts (also known as sybils).
 
 ## Getting Started
 
