@@ -8,16 +8,12 @@ Interactions will be similar to a transaction on the Bitcoin blockchain. An inte
 Create an interaction using the data generated from the client. This will propagate to all connected nodes.
 #### deleteInteraction
 Delete an interaction from the social graph. Either party may choose to delete an interaction by providing their digital signature. This will remove connection from social graph.
-#### rateInteraction
-Rate an interaction on a scale of 1-10. Give parties the ability to rate an interaction based on their own beliefs.
 
 ### Contacts
 #### getAllContacts
 Query the social graph and get all direct connections by providing a public key.
 #### getVerifiedContacts
 Same as getAllContacts, but only return connections that meet the conditions to be considered verified.
-#### getUniqueCount
-Query the social graph and return the total number of unique parties.
 
 ### Uniqueness Verification
 #### amIUnique
@@ -28,8 +24,6 @@ Third-parties will connect to this service, and request information about the un
 ### Uniqueness Verification
 #### isUnique
 Return information about the uniqueness of individual by providing a public key.
-#### getRating
-Get the rating associated with a public key.
 ### Data Storage
 #### addBiometricData
 Associate biometric data with an public key. Will only be made available to the third-party providing the information to increase the certainty of uniqueness.
