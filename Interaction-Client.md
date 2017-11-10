@@ -12,7 +12,7 @@ When you first run Brightside, you'll be asked to enter a name and image for you
 
 When you meet with someone face-to-face, you can record this fact in Brightside. Recording interactions helps verify your status as a unique individual for other applications.
 
-Open Brightside and hit ``record``. You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to record an optional description of the interaction. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
+Open Brightside and hit ``connect``. You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to enter an optional description of the interaction. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
 
 ## Reviewing your Contacts
 
