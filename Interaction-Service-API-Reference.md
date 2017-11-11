@@ -2,7 +2,6 @@
 Each request must be signed and timestamped. The timestamp ensures that the if the request is intercepted, it can't be reused, and it establishes the order of create and remove operations affecting the same connection.
 
 ### Connection Operations
-Connection operations are similar to a transaction on the Bitcoin blockchain. Operations are generated client-side, and sent to the network for verification. Verified operations will propagate to all nodes.
 
 #### createConnection
 Includes the public keys of the two users involved, an unsigned UTC timestamp, and a timestamp signed by both.
