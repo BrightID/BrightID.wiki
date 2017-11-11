@@ -18,7 +18,7 @@ Open Brightside and hit ``connect``. You'll see the other person's name and imag
 
 You should review your contacts to make sure each person is someone you trust. They should be someone you're capable of meeting face-to-face. Each contact should appear only once. If there's a duplicate in your contacts, arrange a face-to-face meeting with the person to see which contact comes up and delete the other one. If you can't meet face-to-face, you should delete the contact.
 
-If one of your contacts is on a watch list (⚠️ icon), you should follow the link to read why one or more members in the network believe you should remove that contact. It could be because analyzing the network has shown them to be harboring duplicate accounts.
+If one of your contacts is on a watch list (⚠️ icon), you should press the icon to read why you should remove that contact. It could be that analyzing the network has shown they're likely to be harboring duplicate accounts.
 
 Reviewing your contacts regularly helps keep the network free of duplicate accounts and allows applications that depend on Brightside to provide better service.
 
