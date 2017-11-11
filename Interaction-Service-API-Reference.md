@@ -33,7 +33,8 @@ Return information about the uniqueness of individual by providing a public key.
 This score, assigned by anti-sybil systems, grades your likelihood of being unique.
 #### getVerifiedContacts
 Same as getAllContacts, but instead of returning public keys, returns just a set of the scores of a user's contacts (without the public keys).
-The number of contacts a user has and each of their scores is also helpful in determining a user's likelihood of being unique.
+
+The number of contacts a user has and each of their scores is helpful in determining a user's likelihood of being unique.
 ### Data Storage
 #### addBiometricData
 Associate biometric data with an public key. Will only be made available to the third-party providing the information to increase the certainty of uniqueness.
