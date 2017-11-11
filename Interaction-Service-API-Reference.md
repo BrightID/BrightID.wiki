@@ -1,4 +1,4 @@
-## Calls from the Brightside interaction client
+## Calls from the Brightside mobile client
 Each request must be signed and timestamped. The timestamp ensures that the if the request is intercepted, it can't be reused, and it establishes the order of create and remove operations affecting the same connection.
 
 ### Connection Operations
