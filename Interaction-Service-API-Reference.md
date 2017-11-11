@@ -10,7 +10,9 @@ Includes the public keys of the two users involved, an unsigned UTC timestamp, a
 This comes from an interaction that's recorded on the client. 
 
 #### deleteConnection
-Delete a connection from the social graph. Either party may choose to delete an interaction by providing their digital signature. This will remove connection from social graph.
+Either party may choose to delete an interaction by providing an unsigned timestamp and the same timestamp signed with their public key.
+
+This will remove connection from social graph.
 
 ### Contacts
 #### getAllContacts
