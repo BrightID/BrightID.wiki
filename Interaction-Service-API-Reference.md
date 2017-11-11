@@ -4,7 +4,7 @@ Each request must be signed and timestamped. The timestamp ensures that the if t
 ### Connection Operations
 
 #### createConnection
-Includes the public keys of the two users involved, an unsigned UTC timestamp, and a timestamp signed by both.
+Includes the public keys of the two users involved, an unsigned UTC timestamp, and a timestamp signed by both users.
 
 This comes from an interaction that's recorded on the client. 
 
