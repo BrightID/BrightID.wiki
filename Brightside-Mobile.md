@@ -6,7 +6,7 @@ By recording these interactions, you build your contact book and become verified
 
 ## Getting Started
 
-When you first run Brightside, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books.
+When you first run Brightside, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books. This is not sent to servers, only to your contacts.
 
 ## Recording an Interaction
 
