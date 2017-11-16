@@ -11,7 +11,7 @@ This comes from an interaction that's recorded on the client.
 #### deleteConnection
 Either party may choose to delete an interaction by providing an unsigned timestamp and the same timestamp signed with their public key.
 
-This will remove connection from social graph.
+This will remove the connection from social graph.
 
 ### Contacts
 #### getAllContacts
