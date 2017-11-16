@@ -15,7 +15,7 @@ This will remove the connection from social graph.
 
 ### Contacts
 #### getAllContacts
-Query the social graph and get all direct connections by providing a public key.
+Query the social graph and get all direct contacts by providing a public key.
 
 ### Uniqueness Score
 #### getScore
