@@ -1,1 +1,27 @@
-Welcome to the brightside wiki!
+## Introduction
+
+Brightside runs on mobile devices and records face-to-face interactions.
+
+By recording these interactions, you build your contact book and become verified for different services.  It's important to review your contact book often to protect the network against duplicate accounts.
+
+## Getting Started
+
+When you first run Brightside, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books. Your name and image aren't sent to servers, only to your contacts directly.
+
+## Recording an Interaction
+
+When you meet with someone face-to-face, you can record this fact in Brightside. Recording interactions helps verify your status as a unique individual for other applications.
+
+Open Brightside and hit ``connect``. You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to enter an optional description of the interaction. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
+
+## Reviewing your Contacts
+
+You should review your contacts to make sure each person is a unique, trusted individual. They should be someone you're capable of meeting face-to-face. Each contact should appear only once. If there's a duplicate in your contacts, arrange a face-to-face meeting with the person to see which contact comes up and delete the other one. If you can't meet face-to-face, you should delete the contact.
+
+If one of your contacts is on a watch list (⚠️ icon), you should press the icon to read why you should remove that contact. It could be that analyzing the network has shown they're likely to be harboring duplicate accounts.
+
+Reviewing your contacts regularly helps keep the network free of duplicate accounts and allows applications that depend on Brightside to provide better service.
+
+## Authorizing other Applications
+
+You can use Brightside to grant other applications the ability to verify you as a unique individual.
