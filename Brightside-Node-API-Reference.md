@@ -15,13 +15,7 @@ This will remove the connection from social graph.
 
 ### Contacts
 #### getAllContacts
-Query the social graph and get all direct contacts by providing a public key.
-
-### Uniqueness Score
-#### getScore
-Retrieve your own uniqueness score.
-
-This score, assigned by anti-sybil systems, grades your likelihood of being unique.
+Query the social graph and get all contacts by providing a public key.
 
 ## Calls From Third Party Applications
 Third-parties will connect to this service, and request information about the uniqueness of individuals.
@@ -31,7 +25,7 @@ Return information about the uniqueness of individual by providing a public key.
 
 This score, assigned by anti-sybil systems, represents a user's likelihood of being unique.
 #### getAllScores
-Same as getAllContacts, but instead of returning public keys, returns just a set of the scores of a user's contacts.
+Similar to getAllContacts, but instead of returning public keys, returns just a set of the scores of a user's contacts.
 
 The number of contacts a user has and each of their scores can be used by a third-party (along with the user's own score) to determine the likelihood of a user being unique.
 ### Data Storage
