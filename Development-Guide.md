@@ -3,9 +3,9 @@ Development Guide#
 
 The purpose of this guide is to help developers run the brightside mobile application.
 
-React Native Install/Setup.### 
+### React Native Install/Setup.
 
-Dependencies:### 
+### Dependencies
 [git](https://git-scm.com/)
 [node](https://nodejs.org/en/)
 
