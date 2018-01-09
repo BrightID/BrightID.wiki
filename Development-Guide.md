@@ -8,6 +8,6 @@ The purpose of this guide is to help developers run the brightside mobile applic
 * [node](https://nodejs.org/en/)
 
 ### React Native Install/Setup.
-* Clone the repository `git clone git@github.com:Brightside-Social/brightside.git`
+* Clone the repository `git clone git@github.com:BrightID/BrightID.git`
 * Go into the brightside directory and type `npm start`
 * Follow the instructions on the console to live test the app on [expo](http://expo.io/)
