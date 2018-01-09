@@ -1,5 +1,4 @@
 # Development Guide 
-***
 
 The purpose of this guide is to help developers run the BrightID mobile application.
 
