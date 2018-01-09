@@ -1,7 +1,7 @@
 Development Guide# 
 ***
 
-The purpose of this guide is to help developers run the brightside mobile application.
+The purpose of this guide is to help developers run the BrightID mobile application.
 
 ### Dependencies
 * [git](https://git-scm.com/)
