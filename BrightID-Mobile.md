@@ -13,7 +13,7 @@ When you first run BrightID, you'll be asked to enter a name and image for yours
 
 You can create a connection with someone by meeting with them face-to-face.
 
-Make sure that both of you have the BrighID app installed.
+Make sure that both of you have the BrightID app installed.
 
 Open BrightID and hit ``connect``. You'll see the other person's name and image. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
 
