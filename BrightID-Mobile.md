@@ -31,7 +31,7 @@ Your _trust score_ is what other apps look at to determine whether you're unique
 
 ### Groups
 
-To receive a trust score, you must belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest and lowest scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-group's-trust-score).
+To receive a trust score, you must belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest- and lowest-scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-group's-trust-score).
 
 #### Joining a Group
 
