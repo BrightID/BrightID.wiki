@@ -45,6 +45,10 @@ You may also be removed from a group if you fail to keep up a minimum number con
 
 #### Creating a Group
 
+To create a group, specify one to three people from your list of connections to act as co-founders. Specify the minimum % of connections someone must have to current group members to be invited to the group, and the minimum % of connections they must have to current group members to remain in the group.  Invites will be automatically extended, and members will be automatically removed based on these percentages.
+
+A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-group's-trust-score).
+
 ## Authorizing other Applications
 
 You can use BrightID to grant other applications the ability to verify you as a unique individual.
