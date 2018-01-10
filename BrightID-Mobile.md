@@ -1,26 +1,49 @@
-## Introduction
+## Overview
 
-BrightID runs on mobile devices and records real-world interactions.
+BrightID has two main uses:
 
-By recording these interactions, you build your contact book and become verified for different services.  It's important to review your contact book often to protect the network against duplicate accounts.
+* To help users become verified as a unique individual
+* To connect users to apps that offer added benefits for being verified as unique
 
 ## Getting Started
 
-When you first run BrightID, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books. Your name and image aren't sent to servers, only to your contacts directly.
+When you first run BrightID, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books to help them manage their connection with you. Your name and image won't be sent to third-party apps or stored on servers.
 
-## Recording an Interaction
+### Making a Connection
 
-When you meet with someone face-to-face, you can record this fact in BrightID. Recording interactions helps verify your status as a unique individual for other applications.
+You can create a connection with someone by meeting with them face-to-face.
 
-Open BrightID and hit ``connect``. You'll see the other person's name and image. If they're new to your contact book, you'll see a message indicating that fact. There's an area to enter an optional description of the interaction. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
+Make sure that both of you have the BrighID app installed.
 
-## Reviewing your Contacts
+Open BrightID and hit ``connect``. You'll see the other person's name and image. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
 
-You should review your contacts to make sure each person is a unique, trusted individual. They should be someone you're capable of meeting face-to-face. Each contact should appear only once. If there's a duplicate in your contacts, arrange a face-to-face meeting with the person to see which contact comes up and delete the other one. If you can't meet face-to-face, you should delete the contact.
+### Managing Connections
 
-If one of your contacts is on a watch list (⚠️ icon), you should press the icon to read why you should remove that contact. It could be that analyzing the network has shown they're likely to be harboring duplicate accounts.
+In the _Connections_ tab, you'll see your current connections, their [trust scores](#your-trust-score), and the [groups](#groups) to which they belong.
 
-Reviewing your contacts regularly helps keep the network free of duplicate accounts and allows applications that depend on BrightID to provide better service.
+You should review your connections often for duplicates.  If there's a duplicate in your connections, arrange a face-to-face meeting with the person. See which connection comes up when you use the BrightID app and remove the other one. If you can't meet face-to-face, you should remove both connections.
+
+Beware of individuals you don't know well attempting to make a connection with you--especially if they do so in a way that bypasses the normal, face-to-face operation of BrightID.  Remove connections with less-trusted individuals.
+
+## Your Trust Score
+
+Your _trust score_ is what other apps look at to determine whether you're unique.  Different apps may have different trust score requirements.  Your trust score comes from belonging to _groups_
+
+### Groups
+
+To receive a trust score, you have to belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest and lowest scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-group's-trust-score).
+
+#### Joining a Group
+
+Once you've made enough connections to existing members of a group, you'll be invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once you've joined, it will move to the _Current_ section.
+
+#### Leaving a Group
+
+You can leave a group at any time from the _groups_ tab.  The group will move from the _Current_ section to the _Eligible_ section.  The group will no longer influence your trust score.
+
+You may also be removed from a group if you fail to keep up a minimum number connections with members.  This can happen as a group grows or if members remove their connections with you.
+
+#### Creating a Group
 
 ## Authorizing other Applications
 
