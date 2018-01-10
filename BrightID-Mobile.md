@@ -27,7 +27,7 @@ Beware of individuals you don't know well attempting to make a connection with y
 
 ## Your Trust Score
 
-Your _trust score_ is what other apps look at to determine whether you're unique.  Different apps may have different trust score requirements.  Your trust score comes from belonging to _groups_
+Your _trust score_ is what other apps look at to determine whether you're unique.  Different apps may have different trust score requirements.  Your trust score comes from belonging to groups.
 
 ### Groups
 
