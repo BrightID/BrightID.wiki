@@ -31,7 +31,7 @@ Your _trust score_ is what other apps look at to determine whether you're unique
 
 ### Groups
 
-To receive a trust score, you must belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest- and lowest-scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-group's-trust-score).
+To receive a trust score, you must belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest- and lowest-scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-groups-trust-score).
 
 #### Joining a Group
 
@@ -49,7 +49,7 @@ To create a group, specify one to three people from your list of connections to 
 
 Specify the minimum percentage of connections someone must have to group members to be invited to the group, and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended, and members will be automatically removed based on these percentages.
 
-A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-group's-trust-score).
+A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
 
 ## Authorizing other Applications
 
