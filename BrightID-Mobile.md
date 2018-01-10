@@ -7,7 +7,7 @@ BrightID has two main uses:
 
 ## Getting Started
 
-When you first run BrightID, you'll be asked to enter a name and image for yourself. This is what you'll send to other users' contact books to help them manage their connection with you. Your name and image won't be sent to third-party apps or stored on servers.
+When you first run BrightID, you'll be asked to enter a name and image for yourself. This is what you'll send to other users to help them manage their connection with you. Your name and image won't be sent to third-party apps or stored on servers.
 
 ### Making a Connection
 
