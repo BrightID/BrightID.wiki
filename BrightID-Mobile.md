@@ -58,4 +58,4 @@ You can use BrightID to grant other applications the ability to verify you as a 
 ## How to Increase a Group's Trust Score
 A group's trust score is determined by its connectivity to other groups with high trust scores. This means the more well-connected your members are, the higher your group's score will be<sup>[1](#1)</sup>.
 
-<b id="1">1</b><sup>Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of users in the current group.</sup>
+<a name="1">1</b> Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of users in the current group.
