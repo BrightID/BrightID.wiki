@@ -53,7 +53,9 @@ A group begins as _provisional_ until it reaches the minimum number of members (
 
 ## Authorizing other Applications
 
-You can use BrightID to grant other applications the ability to verify you as a unique individual.
+You can use BrightID to grant other applications the ability to verify you as a unique individual.  This shares your ID with that application.  Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak the association of that information with your ID.  An application shouldn't display your groups or your trust score to other users.
 
 ## How to Increase a Group's Trust Score
+A group's trust score is determined by its connectivity to other groups with high trust scores. This means the more well-connected your members are, the higher your group's score will be<sup>[1](#1)</sup>.
 
+<b id="1">1</b><sup>Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of users in the current group.</sup>
