@@ -60,5 +60,5 @@ Be careful what information you share with a connected application, because an u
 ## How to Increase a Group's Trust Score
 A group's trust score is determined by its connectivity to other groups with high trust scores. The better connected your members are, the higher your group's score will be.  Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of users in the current group.
 
-Encourage members of your group to make more connections outside of the group.
+Encourage members of your groups to make more connections outside of the group.
 
