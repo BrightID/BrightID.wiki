@@ -55,7 +55,7 @@ A group begins as _provisional_ until it reaches the minimum number of members (
 
 You can use BrightID to grant other applications the ability to see your ID and its associated trust score.  If your trust score is high enough, this allows applications to know that you're unique.
 
-Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak information along with your ID--for example, your real name, or messages you've sent using that app. An application (other than BrightID) shouldn't display your groups or your trust score to other users.
+Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak information along with your ID--for example, your real name, or messages you've sent using that app. An application (other than BrightID) shouldn't display your trust score to other users.
 
 We publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
 
