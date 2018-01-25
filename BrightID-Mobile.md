@@ -45,7 +45,7 @@ You may also be removed from a group if you fail to keep up a minimum number con
 
 #### Creating a Group
 
-To create a group, specify one to three people from your list of connections to act as co-founders.  Once all the co-founders accept an invitation, the group will be created.
+To create a group, specify two people from your list of connections to act as co-founders.  Once all the co-founders accept an invitation, the group will be created.
 
 Specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
 
@@ -56,6 +56,8 @@ A group begins as _provisional_ until it reaches the minimum number of members (
 You can use BrightID to grant other applications the ability to see your ID and its associated trust score.  If your trust score is high enough, this allows applications to know that you're unique.
 
 Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak information along with your ID--for example, your real name, or messages you've sent using that app. An application (other than BrightID) shouldn't display your groups or your trust score to other users.
+
+We publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
 
 ## How to Increase a Group's Trust Score
 A group's trust score is determined by its connectivity to other groups with high trust scores. The better connected your members are, the higher your group's score will be.  Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of members in your group.
