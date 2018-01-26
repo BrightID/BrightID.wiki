@@ -11,7 +11,7 @@ When you first run BrightID, you'll be asked to enter a name and image for yours
 
 ### Making a Connection
 
-You can create a connection with someone by meeting with them face-to-face.
+You can create a connection with someone by meeting with them in person.
 
 Make sure that both of you have the BrightID app installed.
 
@@ -21,9 +21,9 @@ Open BrightID and hit ``connect``. You'll see the other person's name and image.
 
 In the _Connections_ tab, you'll see your current connections, their [trust scores](#your-trust-score), and the [groups](#groups) to which they belong.
 
-You should review your connections often for duplicates.  If there's a duplicate in your connections, arrange a face-to-face meeting with the person. See which connection comes up when you use the BrightID app and remove the other one. If you can't meet face-to-face, you should remove both connections.
+You should review your connections often for duplicates.  If there's a duplicate in your connections, arrange a meeting in person. See which connection comes up when you use the BrightID app and remove the other one. If you can't meet in person, you should remove both connections.
 
-Beware of individuals you don't know well attempting to make a connection with you--especially if they do so in a way that bypasses the normal, face-to-face operation of BrightID.  Remove connections with less-trusted individuals.
+Beware of individuals you don't know well attempting to make a connection with you--especially if they do so in a way that bypasses the normal, in-person operation of BrightID.  Remove connections with less-trusted individuals.
 
 ## Your Trust Score
 
