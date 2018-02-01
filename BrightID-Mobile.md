@@ -19,7 +19,7 @@ Open BrightID and hit ``connect``. You'll see the other person's name and image.
 
 ### Managing Connections
 
-In the _Connections_ tab, you'll see your current connections, their [trust scores](#your-trust-score), and the [groups](#groups) to which they belong.
+In the _Connections_ tab, you'll see your current connections.
 
 You should review your connections often for duplicates.  If there's a duplicate in your connections, arrange a meeting in person. See which connection comes up when you use the BrightID app and remove the other one. If you can't meet in person, you should remove both connections.
 
