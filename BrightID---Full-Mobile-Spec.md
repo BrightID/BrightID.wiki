@@ -72,7 +72,10 @@ The Groups screen will display eligible groups, current groups, ability to searc
 ## View Group
 * Group Avatar (can be auto-generated based on existing connections)
 * Group Name (names of 3 people the person knows in the group. Can be customized)
+* Group Trust Score
 * Actions: Leave Group, Customize, Display Rules
+* A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
+
 
 ### Customize Group
 User can give the group a custom name and image. This is only stored on their phone and not shared with anyone.
@@ -88,13 +91,24 @@ This displays the minimum connection settings for the group.
 * After leaving or being automatically removed from a group it will no longer influence your trust score.
 * There is no way for a person to remove you from a group. It is all automated.
 
-### Create Group
+### Create Group - Select Co-founders
+To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. There will be a two step process to create a group. First, the user will choose two co-founders from their list of connections. 
 
-To create a group, specify two people from your list of connections to act as co-founders.  Once all the co-founders accept an invitation, the group will be created.
+### Create Group - Settings
+Then the user will specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
 
-Specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
+* Minimum Connection to % of group members to join the group.
+  * Someone has to have a connection to this % of members in the group to be automatically invited to join. Allowed values: 51% to 100%
+* Minimum Connection to % of group members to remain in the group.
+  * This allows members to remove someone by breaking their connections with that person. Allowed values: 25% to 100%
 
-A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
+### Create Group - Co-founder Review
+Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. 
+* The other two-cofounders can review the details and then approve or rejecting co-founding the group. 
+* After the group is accepted by all three co-founders, the group will officially be created, and will begin to become eligible for others to join.
+* If any of the co-founders rejected the group being created, then the previously confirmed co-founders will become notified, and the group request will be deactivated. The group creator will have to execute the Create action again to create the group.
+* While a group is still in the "pending" stage--i.e. one or two, but not three co-founders have not accepted it, there needs to be an option to Cancel or Withdraw the creation.
+
 
 ## Authorizing other Applications
 
