@@ -5,19 +5,25 @@ BrightID has two main uses:
 * To help users become verified as a unique individual
 * To connect users to apps that offer added benefits for being verified as unique
 
-## Onboarding Flow
+## Onboarding
+* When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
+* Clicking ``Get Started`` will take the user to the sign up screen.
+
 | Mockup  1 |
 | --------- | 
 | ![Onboarding Flow](https://github.com/BrightID/BrightID/blob/master/images/Onboarding%20Flow.png?raw=true) |
 
-* When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
-* Clicking ``Get Started`` will take the user to the sign up screen.
-
 ## Sign up
-* You'll be asked to add a photo and enter a name (or nym) for yourself. This is what will be send to other users to help them manage their connection with you.
-* Your name and image won't be stored on servers or sent to apps.
+* The user will be asked to add a photo and enter a name (or nym) for themselves. This is what will be send to other users to help them manage their connections.
+* The user's name and image won't be stored on servers or sent to apps.
+* Clicking the ``?`` icon will take the user back to the ``Onboarding`` screen.
 
-### Home
+
+| Mockup  2 |
+| --------- | 
+| ![Sign up](https://github.com/BrightID/BrightID/blob/master/images/Sign%20Up.png?raw=true) |
+
+## Home
 Display the following:
 * Avatar
 * Name
@@ -26,7 +32,12 @@ Display the following:
 * Number of groups
 * Connect (action)
 
-### Making a Connection
+| Mockup  3 |
+| --------- | 
+| ![Home](https://github.com/BrightID/BrightID/blob/master/images/Home%20-%20New.png?raw=true) |
+
+
+## Making a Connection
 Connections can be established by two people by meeting in person. 
 * Both users need to have the BrightID app installed.
 * Each user will open BrightID and hit ``connect`` on the ``Home`` screen. They will see the other person's name and image under ``Nearby People``.
@@ -35,7 +46,11 @@ Connections can be established by two people by meeting in person.
 * The other user will also have to tap you and hit ``confirm``. 
 * After two parties have confirmed, the connection is established.
 
-### Managing Connections
+| Mockup  4 |
+| --------- | 
+| ![Home](https://github.com/BrightID/BrightID/blob/master/images/Home%20-%20Nearby.png?raw=true) |
+
+## Managing Connections
 
 In the _Connections_ tab, you'll see your current connections.
 
