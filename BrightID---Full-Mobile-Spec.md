@@ -5,17 +5,35 @@ BrightID has two main uses:
 * To help users become verified as a unique individual
 * To connect users to apps that offer added benefits for being verified as unique
 
-## Getting Started
+## Onboarding Flow
+| Mockup  1 |
+| --------- | 
+| ![Onboarding Flow](https://github.com/BrightID/BrightID/blob/master/images/Onboarding%20Flow.png?raw=true) |
 
-When you first run BrightID, you'll be asked to enter a name and image for yourself. This is what you'll send to other users to help them manage their connection with you. Your name and image won't be sent to third-party apps or stored on servers.
+* When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
+* Clicking ``Get Started`` will take the user to the sign up screen.
+
+## Sign up
+* You'll be asked to add a photo and enter a name (or nym) for yourself. This is what will be send to other users to help them manage their connection with you.
+* Your name and image won't be stored on servers or sent to apps.
+
+### Home
+Display the following:
+* Avatar
+* Name
+* Trust Score
+* Number of connections
+* Number of groups
+* Connect (action)
 
 ### Making a Connection
-
-You can create a connection with someone by meeting with them in person.
-
-Make sure that both of you have the BrightID app installed.
-
-Open BrightID and hit ``connect``. You'll see the other person's name and image. If everything looks ok, hit ``confirm``. If something looks wrong, hit ``cancel`` and start again.
+Connections can be established by two people by meeting in person. 
+* Both users need to have the BrightID app installed.
+* Each user will open BrightID and hit ``connect`` on the ``Home`` screen. They will see the other person's name and image under ``Nearby People``.
+* They each tap the other person's image and then hit ``confirm``. 
+* If something looks wrong, they can hit ``cancel`` and start again.
+* The other user will also have to tap you and hit ``confirm``. 
+* After two parties have confirmed, the connection is established.
 
 ### Managing Connections
 
