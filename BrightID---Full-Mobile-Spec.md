@@ -39,9 +39,10 @@ Once you've made enough connections to existing members of a group, you'll be in
 
 #### Leaving a Group
 
-You can leave a group at any time from the _groups_ tab.  The group will move from the _Current_ section to the _Eligible_ section.  The group will no longer influence your trust score.
-
-You may also be removed from a group if you fail to keep up a minimum number connections with members.  This can happen as a group grows or if members remove their connections with you.
+* You can leave a group at any time from the _groups_ tab.  The group will move from the _Current_ section to the _Eligible_ section. (You will be able to join it again)
+* You may also be automatically removed from a group if you fail to keep up a minimum number connections with members.  This can happen as a group grows or if members remove their connections with you.
+* After leaving or being automatically removed from a group it will no longer influence your trust score.
+* There is no way for a person to remove you from a group. It is all automated.
 
 #### Creating a Group
 
