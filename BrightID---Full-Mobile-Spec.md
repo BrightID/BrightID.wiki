@@ -62,22 +62,33 @@ Beware of individuals you don't know well attempting to make a connection with y
 
 Your _trust score_ is what other apps look at to determine whether you're unique.  Different apps may have different trust score requirements.  Your trust score comes from belonging to groups.
 
-### Groups
-
 To receive a trust score, you must belong to one or more groups.  Each group has its own trust score.  Your trust score is the average of the trust scores of your highest- and lowest-scoring groups.  You can view a group's trust score when deciding whether to join it, keeping in mind that [your own actions in community-building could increase a group's score](#how-to-increase-a-groups-trust-score).
 
-#### Joining a Group
+## Groups
+The Groups screen will display eligible groups, current groups, ability to search, and a way to create new groups.
 
-Once you've made enough connections to existing members of a group, you'll be invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once you've joined, it will move to the _Current_ section.
+* Once you've made enough connections to existing members of a group, you'll be automatically invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once you've joined, it will move to the _Current_ section.
 
-#### Leaving a Group
+## View Group
+* Group Avatar (can be auto-generated based on existing connections)
+* Group Name (names of 3 people the person knows in the group. Can be customized)
+* Actions: Leave Group, Customize, Display Rules
 
-* You can leave a group at any time from the _groups_ tab.  The group will move from the _Current_ section to the _Eligible_ section. (You will be able to join it again)
+### Customize Group
+User can give the group a custom name and image. This is only stored on their phone and not shared with anyone.
+
+### Display Rules
+This displays the minimum connection settings for the group.
+
+### Leaving a Group
+
+* You can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
+* After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
 * You may also be automatically removed from a group if you fail to keep up a minimum number connections with members.  This can happen as a group grows or if members remove their connections with you.
 * After leaving or being automatically removed from a group it will no longer influence your trust score.
 * There is no way for a person to remove you from a group. It is all automated.
 
-#### Creating a Group
+### Create Group
 
 To create a group, specify two people from your list of connections to act as co-founders.  Once all the co-founders accept an invitation, the group will be created.
 
