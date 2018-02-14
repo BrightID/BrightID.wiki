@@ -94,6 +94,7 @@ The Groups screen will display eligible groups, current groups, ability to searc
 
 ## View Group - Actions
 After clicking the three dots on the View Group screen, action items will be displayed: Leave Group, Display Rules, Customize Group
+
 | Mockup  8 |
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Action%20Menu.png?raw=true) |
@@ -112,14 +113,14 @@ This displays the minimum connection settings for the group that the co-founders
 * After leaving or being automatically removed from a group it will no longer influence your trust score.
 * There is no way for a person to remove you from a group. It is all automated.
 
-### Create Group - Select Co-founders
+## Create Group - Select Co-founders
 To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. There will be a two step process to create a group. First, the user will choose two co-founders from their list of connections. 
 
 | Mockup  9 |
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
 
-### Create Group - Settings
+## Create Group - Settings
 Then the user will specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
 
 * Minimum Connection to % of group members to join the group.
@@ -131,7 +132,7 @@ Then the user will specify the minimum percentage of connections someone must ha
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Settings.png?raw=true) |
 
-### Create Group - Co-founder Review
+## Create Group - Co-founder Review
 Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. 
 * The other two-cofounders can review the details and then approve or rejecting co-founding the group. 
 * After the group is accepted by all three co-founders, the group will officially be created, and will begin to become eligible for others to join.
@@ -150,4 +151,3 @@ You can use BrightID to grant other applications the ability to see your ID and 
 Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak information along with your ID--for example, your real name, or messages you've sent using that app. An application shouldn't display your trust score to other users.
 
 We publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
-
