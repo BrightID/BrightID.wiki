@@ -25,7 +25,7 @@ Encourage members of your groups to make more connections outside of the group.
 | ![Onboarding Flow](https://github.com/BrightID/BrightID/blob/master/images/Onboarding%20Flow.png?raw=true) |
 
 ## Sign up
-* The user will be asked to add a photo and enter a name (or nym) for themselves. This is what will be send to other users to help them manage their connections.
+* The user will be asked to add a photo and enter a name (or nym) for themselves. This is what will be sent to other users to help them manage their connections.
 * The user's name and image won't be stored on servers or sent to apps.
 * Clicking the ``?`` icon will take the user back to the ``Onboarding`` screen.
 
@@ -134,7 +134,7 @@ Then the user will specify the minimum percentage of connections someone must ha
 
 ## Create Group - Co-founder Review
 Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. 
-* The other two-cofounders can review the details and then approve or rejecting co-founding the group. 
+* The other two-cofounders can review the details and then approve or reject co-founding the group. 
 * After the group is accepted by all three co-founders, the group will officially be created, and will begin to become eligible for others to join.
 * If any of the co-founders rejected the group being created, then the previously confirmed co-founders will become notified, and the group request will be deactivated. The group creator will have to execute the Create action again to create the group.
 * While a group is still in the "pending" stage--i.e. one or two, but not three co-founders have not accepted it, there needs to be an option to Cancel or Withdraw the creation.
