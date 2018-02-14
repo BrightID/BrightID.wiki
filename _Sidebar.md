@@ -1,0 +1,1 @@
+* [Making a Connection](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec#making-a-connection)
