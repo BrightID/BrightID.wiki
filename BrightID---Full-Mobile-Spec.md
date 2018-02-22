@@ -85,8 +85,7 @@ The Groups screen will display eligible groups, current groups, ability to searc
 ## View Group
 * Group Avatar (can be auto-generated based on existing connections)
 * Group Name (names of 3 people the person knows in the group. Can be customized)
-* Group Trust Score
-* A group begins as _provisional_ until it reaches the minimum number of members (12), at which point it receives a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
+* Group Trust Score.  All groups receive a trust score.  See [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
 
 | Mockup  7 |
 | --------- | 
