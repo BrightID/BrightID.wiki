@@ -9,7 +9,7 @@ BrightID has two main uses:
 
 A user's _trust score_ is what other apps look at to determine a user's uniqueness.  Different apps may have different trust score requirements.  A user's trust score is derived from the groups they belong to.
 
-To receive a trust score, the user must belong to one or more groups.  Each group has its own trust score.  A user's trust score is the average of the trust scores of your highest- and lowest-scoring groups.  User's can view a group's trust score before deciding whether to join it, keeping in mind that a user's own actions in community-building could increase a group's score.
+To receive a trust score, the user must belong to one or more groups.  Each group has its own trust score.  A user's trust score is the average of the trust scores of their highest- and lowest-scoring groups.  User's can view a group's trust score before deciding whether to join it, keeping in mind that a user's own actions in community-building could increase a group's score.
 
 #### How to Increase a Group's Trust Score
 A group's trust score is determined by its connectivity to other groups with high trust scores. The better connected your members are, the higher your group's score will be.  Connections from other groups are weighted by the number of unique users connecting from the other group divided by the number of members in your group.
