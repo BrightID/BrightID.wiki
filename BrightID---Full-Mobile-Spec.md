@@ -123,7 +123,7 @@ To create a group, the user will click the "plus" icon on the Groups screen. Eac
 Then the user will specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
 
 * Minimum Connection to % of group members to join the group.
-  * Someone has to have a connection to this % of members in the group to be automatically invited to join. Allowed values: 51% to 100%
+  * Someone has to have a connection to this % of members in the group to be automatically invited to join. Allowed values: 50% to 100%
 * Minimum Connection to % of group members to remain in the group.
   * This allows members to remove someone by breaking their connections with that person. Allowed values: 25% to 100%
 
