@@ -102,8 +102,8 @@ After clicking the three dots on the View Group screen, action items will be dis
 ### Customize Group
 User can give the group a custom name and image. This is only stored on their phone and not shared with anyone. This means different user's that belong to the group can store different nicknames and images for it locally. This functions similar to a contact book on a mobile phone.
 
-### Display Rules
-This displays the minimum connection settings for the group that the co-founders set when the group was created.
+### Connection Requirements
+This displays the minimum number of connections needed to group members to join the group, and the minimum number of connections to group members to remain in the group.
 
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
@@ -119,21 +119,9 @@ To create a group, the user will click the "plus" icon on the Groups screen. Eac
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
 
-## Create Group - Settings
-Then the user will specify the minimum percentage of connections someone must have to group members to be invited to the group and the minimum percentage of connections they must have to group members to remain in the group.  Invites will be automatically extended and members will be automatically removed based on these percentages.
-
-* Minimum Connection to % of group members to join the group.
-  * Someone has to have a connection to this % of members in the group to be automatically invited to join. Allowed values: 50% to 100%
-* Minimum Connection to % of group members to remain in the group.
-  * This allows members to remove someone by breaking their connections with that person. Allowed values: 25% to 100%
-
-| Mockup  10 |
-| --------- | 
-| ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Settings.png?raw=true) |
-
-## Create Group - Co-founder Review
+## Create Group - Co-founder Approval
 Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. 
-* The other two-cofounders can review the details and then approve or reject co-founding the group. 
+* The other two-cofounders can then approve or reject co-founding the group. 
 * After the group is accepted by all three co-founders, the group will officially be created, and will begin to become eligible for others to join.
 * If any of the co-founders rejected the group being created, then the previously confirmed co-founders will become notified, and the group request will be deactivated. The group creator will have to execute the Create action again to create the group.
 * While a group is still in the "pending" stage--i.e. one or two, but not three co-founders have not accepted it, there needs to be an option to Cancel or Withdraw the creation.
@@ -145,8 +133,6 @@ Only one of the co-founders will execute the "create" action. The other two co-f
 
 ## Authorizing other Applications
 
-You can use BrightID to grant other applications the ability to see your ID and its associated trust score.  If your trust score is high enough, this allows applications to know that you're unique.
+You can use BrightID to grant other applications the ability to look up your trust score (without needing to share any other information about yourself).  That application can then extend privileges to you based on your trust score.
 
-Be careful what information you share with a connected application, because an unscrupulous or insecure app could leak information along with your ID--for example, your real name, or messages you've sent using that app. An application shouldn't display your trust score to other users.
-
-We publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
+We will publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
