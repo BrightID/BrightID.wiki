@@ -65,7 +65,7 @@ Connections can be established by two people by meeting in person.
 
 In the _Connections_ tab, the user's current connections will be displayed. Clicking the action menu next to the connection will open a menu. One of the options will be "Remove Connection"
 
-Suggested Usage: The user is expected to review their connections often for duplicates.  If there's a duplicate in their connections, they should arrange a meeting in person and see which connection comes up when they use the BrightID app, and remove the other one. If it's impossible to meet in person, it is suggested to remove both connections. The users need to beware of individuals they don't know well attempting to make a connection -- especially if they do so in a way that bypasses the normal, in-person operation of BrightID.
+Suggested Usage: The user is expected to review their connections for duplicates.  Connections are ordered such that two similar connections will appear next to each other.  If there's a duplicate in their connections, they should arrange a meeting in person and see which connection comes up when they use the BrightID app, and remove the other one. If it's impossible to meet in person, it is suggested to remove both connections. The users need to beware of individuals they don't know well attempting to make a connection -- especially if they do so in a way that bypasses the normal, in-person operation of BrightID.
 
 | Mockup  5 |
 | --------- | 
@@ -103,7 +103,7 @@ After clicking the three dots on the View Group screen, action items will be dis
 User can give the group a custom name and image. This is only stored on their phone and not shared with anyone. This means different user's that belong to the group can store different nicknames and images for it locally. This functions similar to a contact book on a mobile phone.
 
 ### Connection Requirements
-This displays the minimum number of connections needed to group members to join the group, and the minimum number of connections to group members to remain in the group.
+This displays the minimum number of connections to group members needed to join the group, and the minimum number of connections to group members needed to remain in the group.
 
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
