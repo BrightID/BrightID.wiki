@@ -102,8 +102,8 @@ After clicking the three dots on the View Group screen, action items will be dis
 ### Customize Group
 User can give the group a custom name and image. This is only stored on their phone and not shared with anyone. This means different user's that belong to the group can store different nicknames and images for it locally. This functions similar to a contact book on a mobile phone.
 
-### Connection Requirements
-This displays the minimum number of connections to group members needed to join the group, and the minimum number of connections to group members needed to remain in the group.
+### Display Rules
+This displays the minimum number of connections to group members needed to join the group, and the minimum number of connections to group members needed to remain in the group.  It also shows how many connections you have to members of the group.
 
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
