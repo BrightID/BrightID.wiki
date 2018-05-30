@@ -12,7 +12,9 @@ All project code exists in the `src` folder. The app uses a [redux](https://redu
   * contains the state of the app. initializing and updating the app state happens here
 * Store
   * initializes middleware for the redux store
-* Screens
-  * Each folder will have an `index.js` file which acts as a higher order react component, passing down state and redux actions into normal react components, where most of the styling and UI logic will be contained
+* Components
+  * react components, most of the UI styles and functionality is contained here
+* Containers
+  * higher order components used for mapping state and dispatch actions to props
 * Actions
   * Actions contain much of the logic of the application, API handling will happen here, constants are used for updating the store
