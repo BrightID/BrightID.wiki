@@ -14,7 +14,6 @@ All project code exists in the `src` folder. The app uses a [redux](https://redu
   * initializes middleware for the redux store
 * Components
   * react components, most of the UI styles and functionality is contained here
-* Containers
-  * higher order components used for mapping state and dispatch actions to props
+  * components are exported with react-redux `connect` function to map state and dispatch
 * Actions
-  * Actions contain much of the logic of the application, API handling will happen here, constants are used for updating the store
+  * Actions contain much of the logic of the application, API handling will happen here, constants are used for updating the reducer
