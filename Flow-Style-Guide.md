@@ -36,7 +36,6 @@ export default class BottomNav extends React.Component<Props> {
 	}
 }
 ```
-The two main changes are how we import React, and the <Props> addition to React.component. Flow is more comprehensive and easier to debug than `prop-types'. 
 
 In action dispatchers, its useful to include static typing to help manage the state of the application. To include static types with object destructuring syntax, simply add a second object with flow types:
 
