@@ -61,6 +61,6 @@ export const setUserData = ({
 });
 ```
 
-Flow is optional, but very useful. 
+Flow is designed to be optional, but very useful. 
 
 
