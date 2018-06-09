@@ -61,6 +61,4 @@ export const setUserData = ({
 });
 ```
 
-Flow is designed to be optional, but very useful. 
-
-
+It isn't necessary to add static types onto every function in the codebase. Flow is designed to be optional, but its extremely useful.
