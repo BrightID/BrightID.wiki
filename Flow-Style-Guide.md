@@ -60,6 +60,7 @@ export const setUserData = ({
   avatarUri,
 });
 ```
-  
+
+Flow is optional, but very useful. 
 
 
