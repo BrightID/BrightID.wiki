@@ -63,4 +63,4 @@ export const setUserData = ({
 });
 ```
 
-It isn't necessary to add static types onto every function in the codebase. Flow is designed to be incremental, but its extremely useful.
+It isn't necessary to add static types onto every function in the codebase. Flow is designed to be incremental.
