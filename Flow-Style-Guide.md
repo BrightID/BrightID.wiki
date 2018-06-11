@@ -1,4 +1,6 @@
-We are using [flow](https://flow.org/en/), a static type checker for javascript in this project. The main use case for flow is replacing `prop-types` in React Components. You can read more about that [here](https://flow.org/en/docs/react/components/). Another important reason we are using flow is for managing the complexity of redux. We are passing lots of data throughout the react-native application, and flow helps keep track of the data. Here's an example of replacing `prop-types` with flow types:
+If you don't have [flow](https://flow.org/) installed on your computer, there is a version of flow included in the project's `node_modules` folder. React-native uses flow ^0.67.0. Babel will compile flow types automatically as well.
+
+The most prominent use of flow typing in the codebase will be for declaring props in React Components. You can read more about flow's integration with react [here](https://flow.org/en/docs/react/components/). Another important reason we are using flow is for managing the complexity of redux. We are passing lots of data throughout the react-native application, and flow helps keep track of the data. Here's an example of replacing `prop-types` with flow types:
 
 ```
 import React from "react";
