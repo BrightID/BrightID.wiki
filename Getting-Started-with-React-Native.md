@@ -1,4 +1,4 @@
-If you'd like to help test or contribute to this project, and you are new to react native / expo, here's a few tips for getting started:
+If you'd like to help with BrightID, and you are new to react native / expo, here's a few tips for getting started:
 
 There are two repos, [brightID-rn](https://github.com/BrightID/BrightID/tree/master/BrightID-rn) and [brightID-expo](https://github.com/BrightID/BrightID/tree/master/BrightID-expo). It's easier to get started with the expo client. Download expo on your mobile device, clone the repo, cd into the brightId-expo directory, and install the dependencies:
 
