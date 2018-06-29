@@ -24,4 +24,4 @@ react-native link
 react-native run-android
 // or react-native run-ios
 ```
-There are plenty of tutorials online for getting started with React Native. Configuring xcode / android studio can be very time consuming. If you run into any errors, open an issue here find someone on [decstack](https://hub.decstack.com/projects/channels/brightid)
+There are plenty of tutorials online for getting started with React Native. Configuring xcode / android studio can be very time consuming. If you run into any errors, open an issue here or find someone on [decstack](https://hub.decstack.com/projects/channels/brightid)
