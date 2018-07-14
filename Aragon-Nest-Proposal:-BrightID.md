@@ -11,7 +11,7 @@ BrightID offers the following advantages as an identity provider:
 
 * Non-intrusive: individuals are required to share neither personal data nor biometrics.
 
-* Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. The availability of compelling apps is important because BrightID requires the user to perform the task of registering social connections.
+* Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. The availability of compelling apps is important to the adoption of BrightID.
 
 * Decentralized: anyone can run a BrightID node to receive anonymous connection data and compute trust scores locally.
 
