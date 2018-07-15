@@ -25,7 +25,7 @@ BrightID offers the following advantages as an identity provider:
 
 To provide a working solution for Aragon, BrightID must create at a minimum
 1. An app for registering and creating connections to build one's trust score.
-1. An anti-sybil system that analyzes the trust graph, modeled using up-to-date user behavior.
+1. An anti-sybil system that analyzes the trust graph, modelling up-to-date user behavior.
 1. Smart contracts to allow a node to publish anonymous trust scores to the blockchain.
 1. Seed groups local to known, honest Aragon users (founders, employees, stakeholders).
 
