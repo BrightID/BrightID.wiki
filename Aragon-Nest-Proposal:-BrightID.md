@@ -9,7 +9,7 @@ BrightID offers the following advantages as an identity provider:
 * Anonymous (pseudonymous)
 * Self-sovereign: an individual manages their own keys locally and authorizes an application to look up their trust score by sharing a public key.
 * Non-intrusive: individuals are required to share neither personal data nor biometrics.
-* Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. The availability of compelling apps is important to the mission of BrightID.
+* Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. Supporting an ecosystem of compelling apps is important to the mission of BrightID.
 * Decentralized: anyone can run a BrightID node to receive anonymous connection data and compute trust scores locally.
 
 ## Risks
