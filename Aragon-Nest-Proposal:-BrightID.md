@@ -6,7 +6,7 @@ In the context of Aragon, individuals need to be able to participate in agreemen
 
 BrightID offers the following advantages as an identity provider:
 
-* Supports anonymity/pseudonymity
+* Anonymity/pseudonymity
 * Self-sovereign: an individual manages their own keys locally and authorizes an application to look up their trust score (which represents their likelihood of being unique) by sharing a public key.
 * Non-intrusive: individuals are required to share neither personal data nor biometrics.
 * Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. The availability of compelling apps is important to the adoption of BrightID.
