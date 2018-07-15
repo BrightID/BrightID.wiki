@@ -2,7 +2,7 @@
 
 BrightID solves the problem of verifying that a person exists only once within a system, while allowing that person to remain anonymous.
 
-In the context of Aragon, individuals need to be able to participate without being required to reveal their physical or social identities. At the same time, participants may require the assurance that the same individual isn't represented by multiple addresses. With the existing (Keybase) solution, an individual could control multiple addresses by linking each to a different social media account. Users are free to choose an identity provider (or none at all), but there should be an option to support the cases where participants need to enforce one-address-per-person. There also needs to be the possibility of pseudonymous, yet trusted, participation.
+In the context of Aragon, individuals need to be able to participate without being required to reveal their physical or social identities. At the same time, participants may require the assurance that a single individual isn't represented by multiple addresses. With the existing (Keybase) solution, an individual could control multiple addresses by linking each to a different social media account. Users are free to choose an identity provider (or none at all), but there should be an option to support the cases where participants need to enforce one-address-per-person. There also needs to be the possibility of pseudonymous, yet trusted, participation.
 
 BrightID offers the following advantages as an identity provider:
 
