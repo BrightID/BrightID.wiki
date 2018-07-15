@@ -12,14 +12,6 @@ BrightID offers the following advantages as an identity provider:
 * Portable: the same id can be used to collect Universal Basic Income, vote in a world-wide election, and participate in the governance of a decentralized organization. The availability of compelling apps is important to the mission of BrightID.
 * Decentralized: anyone can run a BrightID node to receive anonymous connection data and compute trust scores locally.
 
-## Requirements
-
-To provide a working solution for Aragon, BrightID must create at a minimum
-* An app for registering and creating connections to build one's trust score.
-* An anti-sybil system that analyzes the trust graph, modeled using up-to-date user behavior.
-* Smart contracts to allow a node to publish anonymous trust scores to the blockchain.
-* Seed groups local to known, honest Aragon users (founders, employees, stakeholders).
-
 ## Risks
 * Social risks
   * Effort to create connections judged greater than the value of having a trust score.
@@ -31,9 +23,11 @@ To provide a working solution for Aragon, BrightID must create at a minimum
 
 ## Deliverables
 
-1. An [ERC721](https://github.com/ethereum/eips/issues/721)-compatible token interface to represent non-fungible resources (the eagles)
-2. A set of AragonOS-compatible smart contracts to feed them with multiple tokens, with the contracts burning them afterwards
-3. A web interface to let users interact with the eagles, collect and trade them as they see fit
+To provide a working solution for Aragon, BrightID must create at a minimum
+1. An app for registering and creating connections to build one's trust score.
+1. An anti-sybil system that analyzes the trust graph, modeled using up-to-date user behavior.
+1. Smart contracts to allow a node to publish anonymous trust scores to the blockchain.
+1. Seed groups local to known, honest Aragon users (founders, employees, stakeholders).
 
 ## Grant size
 
