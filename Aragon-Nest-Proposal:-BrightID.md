@@ -39,7 +39,10 @@ Success reward: Up to $50k in ANT, given out when all deliverables are ready.
 
 ## Application requirements
 
-- Proof of concept of the smart contracts for the ERC721-compatible token. Alternatively, a whitepaper researching the implementation of the whole protocol
+- [A discussion of the methodology for choosing the initial anti-sybil algorithm](https://docs.google.com/document/d/1sIpRxH6k1eWwb_KImNa-QF35g5VP28UHrMUX6L6fyvA/edit#heading=h.oypkot9eod53) to run on the trust graph.
+- [A spec of the proposed application](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec) used to make connections to build one's _trust score_ (needed to be anonymously verified as "unique").
+- [Project website.](https://www.brightid.org/)
+- [Github repo](https://github.com/BrightID/BrightID) with links to kanbans and issues showing the progress to date.
 - Details of the team members, alongside with their willingness in terms of implication
 - Estimated average burn rate for completing the deliverables
 - Legal structure to be adopted, if any
