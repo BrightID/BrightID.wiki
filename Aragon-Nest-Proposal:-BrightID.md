@@ -14,7 +14,7 @@ BrightID offers the following advantages as an identity provider:
 
 ## Risks
 * Social risks
-  * Effort to create connections judged greater than the value of having a trust score.
+  * Users judge the effort to create connections greater than the value of having a trust score.
   * Users never "opt-in" due to low adoption and therefore low perceived value.
   * Users fail to achieve adequate trust scores due to the lack of seed groups.
   * System failure due to widespread bribery or collusion.
