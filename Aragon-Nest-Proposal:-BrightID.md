@@ -17,7 +17,7 @@ BrightID offers the following advantages as an identity provider:
   * Users judge the effort to create connections greater than the value of having a trust score.
   * Users never "opt-in" due to low adoption and therefore low perceived value.
   * Users fail to achieve adequate trust scores due to the lack of seed groups.
-  * System failure due to widespread bribery or collusion.
+  * System failure due to rampant bribery or collusion.
 * Technical risks
   * Failure of the anti-sybil system; too many false positives or negatives for scores to be meaningful.
 
