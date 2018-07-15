@@ -49,10 +49,11 @@ Success reward: Up to $50k in ANT, given out when all deliverables are ready.
 
 The development timeline will be the following one in regards to each deliverable:
 
-1. Jan 2018
-2. Feb 2018
-3. Apr 2018
+1. t+2 months
+1. t+2 months
+1. t+3 months
+1. t+3 months
 
-Testnet launch will be expected during March 2018, with mainnet launch being June 2018
+A working application plus usable trust scores for pseudonymous Aragon users available on the blockchain 3 months from the approval date for the funding.
 
 
