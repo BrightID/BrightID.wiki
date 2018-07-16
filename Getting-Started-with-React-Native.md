@@ -1,27 +1,167 @@
-If you'd like to help with BrightID, and you are new to react native / expo, here's a few tips for getting started:
+In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. 
 
-There are two directories, [BrightID-rn](https://github.com/BrightID/BrightID/tree/master/BrightID-rn) and [brightID-expo](https://github.com/BrightID/BrightID/tree/master/brightID-expo). It's easier to get started with `brightID-expo]. 
+Here's instructions for getting BrightID up and running:
 
-To get started with expo, first [download expo](https://expo.io/) on your mobile device, and after going into the brightId-expo directory in your terminal, run:
-
-```
-yarn install
-yarn start
-```
-
-It's really simple. I recommend following the instructions for texting a link to your mobile phone. You can view the app in the expo client and start developing immediately. On a side note, if you are running iOS, the image picker isn't working because I haven't been able to enable camera permissions on expo, so that's something to watch out for.
-
-In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. I found that getting started with xcode is relatively straight forward, but getting started android studio is a little trickier. You have to follow their directions carefully for downloading the **Android 6.0 (marshmallow)** sdk, add an environmental variable `ANDROID_HOME` in your path, and *make sure the android emulator is running prior to running `react native run-android` in the terminal*.  
-
-In order to run the non-expo react-native client, you'll have to install `react-native-cli` globally and run the following the `BrightID-rn` directory:
+1. `cd` into the `BrightID-rn` directory
+2. make sure that `react-native-cli` is installed globally
+3. make sure that `rn-nodeify` is installed globally 
+4. make sure that `yarn` is installed globally
+5. run `yarn`
+6. open the `node_modules` folder
+7. open `react-native-camera/android`
+8. replace `build.gradle` with:
 
 ```
-// if you haven't already installed it
-npm install -g react-native-cli
-// cd BrightID-rn
-yarn install
-react-native link
-react-native run-android
-// or react-native run-ios
+buildscript {
+  repositories {
+    jcenter()
+    google()
+    maven {
+      url 'https://maven.google.com'
+    }
+  }
+
+  dependencies {
+    classpath 'com.android.tools.build:gradle:3.0.0'
+  }
+}
+
+apply plugin: 'com.android.library'
+
+def DEFAULT_COMPILE_SDK_VERSION             = 26
+def DEFAULT_BUILD_TOOLS_VERSION             = "26.0.3"
+def DEFAULT_TARGET_SDK_VERSION              = 26
+def DEFAULT_GOOGLE_PLAY_SERVICES_VERSION    = "12.0.1"
+def DEFAULT_SUPPORT_LIBRARY_VERSION         = "27.1.0"
+
+android {
+  compileSdkVersion rootProject.hasProperty('compileSdkVersion') ? rootProject.compileSdkVersion : DEFAULT_COMPILE_SDK_VERSION
+  buildToolsVersion rootProject.hasProperty('buildToolsVersion') ? rootProject.buildToolsVersion : DEFAULT_BUILD_TOOLS_VERSION
+
+  defaultConfig {
+    minSdkVersion 16
+    targetSdkVersion rootProject.hasProperty('targetSdkVersion') ? rootProject.targetSdkVersion : DEFAULT_TARGET_SDK_VERSION
+
+    versionCode 1
+    versionName "1.0.0"
+  }
+  lintOptions {
+    abortOnError false
+    warning 'InvalidPackage'
+  }
+}
+
+repositories {
+  mavenCentral()
+  maven {
+   url 'https://maven.google.com'
+  }
+  maven { url "https://jitpack.io" }
+  maven {
+    // All of React Native (JS, Obj-C sources, Android binaries) is installed from npm
+    url "$rootDir/../node_modules/react-native/android"
+  }
+}
+
+dependencies {
+  def googlePlayServicesVersion = rootProject.hasProperty('googlePlayServicesVersion')  ? rootProject.googlePlayServicesVersion : DEFAULT_GOOGLE_PLAY_SERVICES_VERSION
+  def supportLibVersion = rootProject.hasProperty('supportLibVersion')  ? rootProject.supportLibVersion : DEFAULT_SUPPORT_LIBRARY_VERSION
+
+  provided 'com.facebook.react:react-native:+'
+  provided 'com.facebook.infer.annotation:infer-annotation:+'
+  compile "com.google.zxing:core:3.2.1"
+  compile "com.drewnoakes:metadata-extractor:2.9.1"
+  compile "com.google.android.gms:play-services-vision:$googlePlayServicesVersion"
+  compile "com.android.support:exifinterface:$supportLibVersion"
+  compile "com.android.support:support-annotations:$supportLibVersion"
+  compile "com.android.support:support-v4:$supportLibVersion"
+}
+
 ```
-There are plenty of tutorials online for getting started with React Native. Configuring xcode / android studio can be very time consuming. If you run into any errors, open an issue here or find me on [decstack](https://hub.decstack.com/projects/channels/brightid)
+9. open `react-native-image-picker/android`
+10. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+
+```
+android {
+    compileSdkVersion 26
+    buildToolsVersion "26.0.3"
+
+    defaultConfig {
+        minSdkVersion 16
+        targetSdkVersion 26
+        versionCode 1
+        versionName computeVersionName()
+    }
+    lintOptions {
+        abortOnError false
+    }
+}
+```
+11. Open `react-native-os/android`
+12. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+
+```
+android {
+    compileSdkVersion 26
+    buildToolsVersion "26.0.3"
+
+    defaultConfig {
+        minSdkVersion 16
+        targetSdkVersion 26
+        versionCode 1
+        versionName "0.2.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // needed for https://github.com/square/okio/issues/58
+    lintOptions {
+        abortOnError false
+        warning 'InvalidPackage'
+    }
+}
+```
+13. open `react-native-randombytes/android`
+14. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+
+```
+android {
+    compileSdkVersion 26
+    buildToolsVersion "26.0.3"
+
+    defaultConfig {
+        minSdkVersion 16
+        targetSdkVersion 26
+        versionCode 1
+        versionName "1.0"
+    }
+}
+```
+15. open `react-native-vector-icons/android`
+16. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+
+```
+android {
+  compileSdkVersion 26
+  buildToolsVersion "26.0.3"
+
+  defaultConfig {
+    minSdkVersion 16
+    targetSdkVersion 26
+    versionCode 1
+    versionName "1.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+```
+17. run the command `rn-nodeify --hack`
+18. make sure that an android emulator is running with sdk 25
+19. run the command `react-native run-android`
+
