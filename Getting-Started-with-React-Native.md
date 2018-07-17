@@ -163,7 +163,7 @@ android {
 ```
 17. run the command `rn-nodeify --hack`
 
-Instructions for android:
+### Instructions for android:
 
 1. Download [Android Studio](https://developer.android.com/studio/)
 2. In the SDK manager,  download `Android SDK Platform 25`, `Sources for Android 25`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `25.0.2`. Make sure to check `Show Package Details`
@@ -176,7 +176,7 @@ Instructions for android:
 9. Attempt to recompile.
 10. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
 
-Instructions for iOS
+### Instructions for iOS:
 
 1. Download [Xcode](https://developer.apple.com/xcode/)
 2. Make sure Xcode is set up with the command line tools
