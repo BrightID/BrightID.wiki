@@ -3,7 +3,6 @@ All project code exists in the `src` folder. The app uses a [redux](https://redu
 * App.js
   *  Initializes react-native w/ Redux and React-Navigation 
 * AppRoutes.js
-  * React-Navigation Stack and Switch navigators
   * This is a central part of the application
   * Currently contains two nav stacks: App and Onboarding
 * AppBootstrap
