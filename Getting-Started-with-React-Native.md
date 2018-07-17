@@ -143,7 +143,7 @@ android {
 }
 ```
 15. open `react-native-vector-icons/android`
-16. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+16. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
 
 ```
 android {
@@ -162,6 +162,24 @@ android {
 }
 ```
 17. run the command `rn-nodeify --hack`
-18. make sure that an android emulator is running with sdk 25
-19. run the command `react-native run-android`
 
+Instructions for android:
+
+1. Download [Android Studio](https://developer.android.com/studio/)
+2. In the SDK manager,  download `Android SDK Platform 25`, `Sources for Android 25`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `25.0.2`. Make sure to check `Show Package Details`
+3. Import the `BrightID-rn/android` into android studios or open an existing project
+4. Open `Android  Virtual Device Manager`
+5. Create a new virtual device with `x86 Nougat 25`
+6. Launch an emulator running `API 25`
+7. Run the command `react-native run-android`
+8. If there is a compilation error, look to see if there is a package under `node_modules` whose name begins with `react-native-*`. If there is an error with a specific package, find it in the node_modules folder, and modify the `android/build.gradle` file so that it uses `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
+9. Attempt to recompile.
+10. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
+
+Instructions for iOS
+
+1. Download [Xcode](https://developer.apple.com/xcode/)
+2. Make sure Xcode is set up with the command line tools
+3. Run the command `react-native run-ios`
+4. If you would like to use a different simulator, run the command `react-native --simulator "iPhone 6s"` or whichever simulator you would like 
+5. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
