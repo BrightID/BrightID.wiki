@@ -182,7 +182,8 @@ android {
     }
 }
 ```
-17. run the command `rn-nodeify --hack`
+19. run the command `rn-nodeify --hack`
+20. run the command `react-native run-android` or `react-native run-ios`
 
 ### Instructions for android:
 
