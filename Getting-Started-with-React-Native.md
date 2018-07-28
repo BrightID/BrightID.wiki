@@ -161,6 +161,27 @@ android {
   }
 }
 ```
+17. open `react-native-svg/android`
+18. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
+
+```
+android {
+    compileSdkVersion 26
+    //noinspection GradleDependency
+    buildToolsVersion "26.0.3"
+
+    defaultConfig {
+        minSdkVersion 16
+        //noinspection OldTargetApi
+        targetSdkVersion 16
+        versionCode 1
+        versionName "1.0"
+    }
+    lintOptions {
+        abortOnError false
+    }
+}
+```
 17. run the command `rn-nodeify --hack`
 
 ### Instructions for android:
