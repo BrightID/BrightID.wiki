@@ -7,6 +7,11 @@ Here's instructions for getting BrightID up and running:
 3. make sure that `rn-nodeify` is installed globally 
 4. make sure that `yarn` is installed globally
 5. run `yarn`
+
+If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
+
+If you are using `android`, keep following the instructions below:
+
 6. open the `node_modules` folder
 7. open `react-native-camera/android`
 8. replace `build.gradle` with:
