@@ -7,14 +7,15 @@ Here's instructions for getting BrightID up and running:
 3. make sure that `rn-nodeify` is installed globally 
 4. make sure that `yarn` is installed globally
 5. run `yarn`
+6. run `rn-nodeify --hack`
 
 If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
 
 If you are using `android`, keep following the instructions below:
 
-6. open the `node_modules` folder
-7. open `react-native-camera/android`
-8. replace `build.gradle` with:
+7. open the `node_modules` folder
+8. open `react-native-camera/android`
+9. replace `build.gradle` with:
 
 ```
 buildscript {
@@ -83,8 +84,8 @@ dependencies {
 }
 
 ```
-9. open `react-native-image-picker/android`
-10. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+10. open `react-native-image-picker/android`
+11. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
 
 ```
 android {
@@ -102,8 +103,8 @@ android {
     }
 }
 ```
-11. Open `react-native-os/android`
-12. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+12. Open `react-native-os/android`
+13. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
 
 ```
 android {
@@ -131,8 +132,8 @@ android {
     }
 }
 ```
-13. open `react-native-randombytes/android`
-14. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
+14. open `react-native-randombytes/android`
+15. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
 
 ```
 android {
@@ -147,8 +148,8 @@ android {
     }
 }
 ```
-15. open `react-native-vector-icons/android`
-16. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
+16. open `react-native-vector-icons/android`
+17. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
 
 ```
 android {
@@ -166,8 +167,8 @@ android {
   }
 }
 ```
-17. open `react-native-svg/android`
-18. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
+18. open `react-native-svg/android`
+19. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
 
 ```
 android {
@@ -187,8 +188,8 @@ android {
     }
 }
 ```
-19. run the command `rn-nodeify --hack`
-20. run the command `react-native run-android` or `react-native run-ios`
+20. run the command `rn-nodeify --hack`
+21. run the command `react-native run-android` or `react-native run-ios`
 
 ### Instructions for android:
 
