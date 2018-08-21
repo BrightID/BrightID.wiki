@@ -15,151 +15,29 @@ If you are using `android`, keep following the instructions below:
 
 7. open the `node_modules` folder
 8. open `react-native-camera/android`
-9. replace `build.gradle` with:
+9. at the bottom of the `build.gradle` file, locate `dependencies`
+10. replace `compileOnly` with `provided` and `implementation` with `compile` such that it looks like the code snippet provided:
 
 ```
-def safeExtGet(prop, fallback) {
-    rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
-}
-
-buildscript {
-  repositories {
-    jcenter()
-    google()
-    maven {
-      url 'https://maven.google.com'
-    }
-  }
-
-  dependencies {
-    classpath 'com.android.tools.build:gradle:3.0.0'
-  }
-}
-
-apply plugin: 'com.android.library'
-
-def DEFAULT_COMPILE_SDK_VERSION             = 26
-def DEFAULT_BUILD_TOOLS_VERSION             = "26.0.3"
-def DEFAULT_TARGET_SDK_VERSION              = 26
-def DEFAULT_GOOGLE_PLAY_SERVICES_VERSION    = "12.0.1"
-def DEFAULT_SUPPORT_LIBRARY_VERSION         = "27.1.0"
-
-android {
-  compileSdkVersion rootProject.hasProperty('compileSdkVersion') ? rootProject.compileSdkVersion : DEFAULT_COMPILE_SDK_VERSION
-  buildToolsVersion rootProject.hasProperty('buildToolsVersion') ? rootProject.buildToolsVersion : DEFAULT_BUILD_TOOLS_VERSION
-
-  defaultConfig {
-    minSdkVersion 16
-    targetSdkVersion rootProject.hasProperty('targetSdkVersion') ? rootProject.targetSdkVersion : DEFAULT_TARGET_SDK_VERSION
-
-    versionCode 1
-    versionName "1.0.0"
-  }
-  lintOptions {
-    abortOnError false
-    warning 'InvalidPackage'
-  }
-}
-
-repositories {
-  mavenCentral()
-  maven {
-   url 'https://maven.google.com'
-  }
-  maven { url "https://jitpack.io" }
-  maven {
-    // All of React Native (JS, Obj-C sources, Android binaries) is installed from npm
-    url "$rootDir/../node_modules/react-native/android"
-  }
-}
-
 dependencies {
-  def googlePlayServicesVersion = rootProject.hasProperty('googlePlayServicesVersion')  ? rootProject.googlePlayServicesVersion : DEFAULT_GOOGLE_PLAY_SERVICES_VERSION
-  def supportLibVersion = rootProject.hasProperty('supportLibVersion')  ? rootProject.supportLibVersion : DEFAULT_SUPPORT_LIBRARY_VERSION
-
   provided 'com.facebook.react:react-native:+'
   provided 'com.facebook.infer.annotation:infer-annotation:+'
-  compile "com.google.zxing:core:3.2.1"
+  compile "com.google.zxing:core:3.3.0"
   compile "com.drewnoakes:metadata-extractor:2.9.1"
-  compile "com.google.android.gms:play-services-vision:$googlePlayServicesVersion"
-  compile "com.android.support:exifinterface:$supportLibVersion"
-  compile "com.android.support:support-annotations:$supportLibVersion"
-  compile "com.android.support:support-v4:$supportLibVersion"
+  compile "com.google.android.gms:play-services-vision:${safeExtGet('googlePlayServicesVersion', '12.0.1')}"
+  compile "com.android.support:exifinterface:${safeExtGet('supportLibVersion', '27.1.0')}"
+  compile "com.android.support:support-annotations:${safeExtGet('supportLibVersion', '27.1.0')}"
+  compile "com.android.support:support-v4:${safeExtGet('supportLibVersion', '27.1.0')}"
 }
 
 ```
-10. open `react-native-image-picker/android`
-11. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
 
-```
-android {
-    compileSdkVersion 26
-    buildToolsVersion "26.0.3"
-
-    defaultConfig {
-        minSdkVersion 16
-        targetSdkVersion 26
-        versionCode 1
-        versionName computeVersionName()
-    }
-    lintOptions {
-        abortOnError false
-    }
-}
-```
-12. Open `react-native-os/android`
-13. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
-
-```
-android {
-    compileSdkVersion 26
-    buildToolsVersion "26.0.3"
-
-    defaultConfig {
-        minSdkVersion 16
-        targetSdkVersion 26
-        versionCode 1
-        versionName "0.2.0"
-    }
-
-    buildTypes {
-        release {
-            minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
-        }
-    }
-
-    // needed for https://github.com/square/okio/issues/58
-    lintOptions {
-        abortOnError false
-        warning 'InvalidPackage'
-    }
-}
-```
-14. open `react-native-randombytes/android`
-15. modify `build.gradle` to use compileSdkVersion version 26 and buildToolsVersion "26.0.3"
-
-```
-android {
-    compileSdkVersion safeExtGet('compileSdkVersion', 26)
-    buildToolsVersion safeExtGet('buildToolsVersion', '26.0.3')
-
-    defaultConfig {
-        minSdkVersion safeExtGet('minSdkVersion', 16)
-        targetSdkVersion safeExtGet('targetSdkVersion', 26)
-        versionCode 1
-        versionName "1.0"
-    }
-}
-```
-
-16. run the command `rn-nodeify --hack`
-17. run the command `react-native run-android` or `react-native run-ios`
+11. run the command `react-native run-android` or `react-native run-ios`
 
 ### Instructions for android:
 
 1. Download [Android Studio](https://developer.android.com/studio/)
-2. In the SDK manager,  download `Android SDK Platform 25`, `Sources for Android 25`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `25.0.2`. Make sure to check `Show Package Details`
+2. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 3. Import the `BrightID-rn/android` into android studios or open an existing project
 4. Open `Android  Virtual Device Manager`
 5. Create a new virtual device with `x86 Nougat 25`
