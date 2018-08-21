@@ -152,48 +152,9 @@ android {
     }
 }
 ```
-16. open `react-native-vector-icons/android`
-17. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
 
-```
-android {
-  compileSdkVersion 26
-  buildToolsVersion "26.0.3"
-
-  defaultConfig {
-    minSdkVersion 16
-    targetSdkVersion 26
-    versionCode 1
-    versionName "1.0"
-  }
-  lintOptions {
-    abortOnError false
-  }
-}
-```
-18. open `react-native-svg/android`
-19. modify `build.gradle` to use `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
-
-```
-android {
-    compileSdkVersion 26
-    //noinspection GradleDependency
-    buildToolsVersion "26.0.3"
-
-    defaultConfig {
-        minSdkVersion 16
-        //noinspection OldTargetApi
-        targetSdkVersion 16
-        versionCode 1
-        versionName "1.0"
-    }
-    lintOptions {
-        abortOnError false
-    }
-}
-```
-20. run the command `rn-nodeify --hack`
-21. run the command `react-native run-android` or `react-native run-ios`
+16. run the command `rn-nodeify --hack`
+17. run the command `react-native run-android` or `react-native run-ios`
 
 ### Instructions for android:
 
