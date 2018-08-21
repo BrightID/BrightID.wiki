@@ -18,6 +18,10 @@ If you are using `android`, keep following the instructions below:
 9. replace `build.gradle` with:
 
 ```
+def safeExtGet(prop, fallback) {
+    rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+}
+
 buildscript {
   repositories {
     jcenter()
