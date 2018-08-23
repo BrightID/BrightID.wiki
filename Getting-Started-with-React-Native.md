@@ -15,8 +15,8 @@ If you are using `android`, keep following the instructions below:
 
 7. open the `node_modules` folder
 8. open `react-native-camera/android`
-9. at the bottom of the `build.gradle` file, locate `dependencies`
-10. replace `compileOnly` with `provided` and `implementation` with `compile` such that it looks like the code snippet provided:
+9. at the bottom of the `build.gradle` file, locate the `dependencies` object
+10. replace `compileOnly` with `provided` and `implementation` with `compile` such that it looks like the following:
 
 ```
 dependencies {
@@ -32,7 +32,7 @@ dependencies {
 
 ```
 
-11. run the command `react-native run-android` or `react-native run-ios`
+11. run the command `react-native run-android` or `react-native run-ios` - your choice ;)
 
 ### Instructions for android:
 
@@ -40,12 +40,11 @@ dependencies {
 2. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 3. Import the `BrightID-rn/android` into android studios or open an existing project
 4. Open `Android  Virtual Device Manager`
-5. Create a new virtual device with `x86 Nougat 25`
-6. Launch an emulator running `API 25`
+5. Create a new virtual device with `x86 Nougat 26`
+6. Launch an emulator running `API 26`
 7. Run the command `react-native run-android`
-8. If there is a compilation error, look to see if there is a package under `node_modules` whose name begins with `react-native-*`. If there is an error with a specific package, find it in the node_modules folder, and modify the `android/build.gradle` file so that it uses `compileSdkVersion` version 26 and `buildToolsVersion` "26.0.3"
-9. Attempt to recompile.
-10. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
+8. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
+
 
 ### Instructions for iOS:
 
@@ -54,3 +53,9 @@ dependencies {
 3. Run the command `react-native run-ios`
 4. If you would like to use a different simulator, run the command `react-native --simulator "iPhone 6s"` or whichever simulator you would like 
 5. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
+
+### Instructions for running on device
+
+If you'd like to try running on your own device, please try following these [instructions](https://facebook.github.io/react-native/docs/running-on-device#docsNav)
+
+In Xcode - if you run into an error with react native camera associated with recursive headers - try to locate the react-native-camera module in xcode - which should be linked when you click `RNCamera` above the error message ` - double click `<Multiple values>` next to `Framework Search Paths` - you should see three paths `$(SRCROOT)/../../../ios`, `${BUILT_PRODUCTS_DIR}`, and `$(SRCROOT)/../../ios` labeled as recursive - click recursive and change it to `non-recursive` for each path
