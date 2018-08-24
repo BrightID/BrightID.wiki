@@ -1,17 +1,25 @@
+# Local environment setup
+
 In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
 
-Here's instructions for getting BrightID up and running after your dev environment is setup:
+# Getting BrightID up and running after your dev environment is setup:
 
 1. `cd` into the `BrightID-rn` directory
 2. make sure that `react-native-cli` is installed globally
-3. make sure that `rn-nodeify` is installed globally 
+3. make sure that `rn-nodeify` is installed globally
 4. make sure that `yarn` is installed globally
+
+## Update packages with `yarn`
+
 5. run `yarn`
+
+### Fix after running yarn
+
+Everytime you run `yarn` you have to run `rn-nodeify --hack`
+
 6. run `rn-nodeify --hack`
 
-If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
-
-If you are using `android`, keep following the instructions below.
+### Additional fix after running yarn on Android
 
 Every time you run `yarn`, `BrightID-rn/node_modules/react-native-camera/android/build.gradle` gets reverted and you have to edit the file again.
 
@@ -49,6 +57,8 @@ dependencies {
 
 
 ### Instructions for iOS:
+
+If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
 
 1. Download [Xcode](https://developer.apple.com/xcode/)
 2. Make sure Xcode is set up with the command line tools
