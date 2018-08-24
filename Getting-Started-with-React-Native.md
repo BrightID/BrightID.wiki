@@ -2,24 +2,26 @@
 
 In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
 
-# Getting BrightID up and running after your dev environment is setup:
+## Install build tools
 
-1. `cd` into the `BrightID-rn` directory
-2. make sure that `react-native-cli` is installed globally
-3. make sure that `rn-nodeify` is installed globally
-4. make sure that `yarn` is installed globally
+1. make sure that `react-native-cli` is installed globally
+2. make sure that `rn-nodeify` is installed globally
+3. make sure that `yarn` is installed globally
 
-## Update packages with `yarn`
+# Update packages with `yarn`
 
+This may not be needed if no packages were changed. After a `git pull` see if it compiles without this step.
+
+4. `cd` into the `BrightID-rn` directory
 5. run `yarn`
 
-### Fix after running yarn
+## Fix after running yarn
 
 Everytime you run `yarn` you have to run `rn-nodeify --hack`
 
 6. run `rn-nodeify --hack`
 
-### Additional fix after running yarn on Android
+## Additional fix after running yarn on Android
 
 Every time you run `yarn`, `BrightID-rn/node_modules/react-native-camera/android/build.gradle` gets reverted and you have to edit the file again.
 
@@ -43,7 +45,7 @@ dependencies {
 
 10. run the command `react-native run-android` or `react-native run-ios` - your choice ;)
 
-### Instructions for android:
+### Build instructions for android:
 
 1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 2. Download [Android Studio](https://developer.android.com/studio/)
