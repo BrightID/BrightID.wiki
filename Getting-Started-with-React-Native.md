@@ -36,7 +36,7 @@ dependencies {
 
 ### Instructions for android:
 
-1. Download java [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 2. Download [Android Studio](https://developer.android.com/studio/)
 3. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 4. Import the `BrightID-rn/android` into android studios or open an existing project
