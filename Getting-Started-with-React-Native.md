@@ -45,7 +45,8 @@ dependencies {
 
 10. run the command `react-native run-android` or `react-native run-ios` - your choice ;)
 
-### Build instructions for android:
+# Build
+## Build instructions for android:
 
 1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 2. Download [Android Studio](https://developer.android.com/studio/)
@@ -58,7 +59,7 @@ dependencies {
 9. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
 
 
-### Instructions for iOS:
+## Build instructions for iOS:
 
 If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
 
@@ -68,7 +69,7 @@ If you're using `ios`, run `react-native run-ios` in the terminal to launch the 
 4. If you would like to use a different simulator, run the command `react-native --simulator "iPhone 6s"` or whichever simulator you would like 
 5. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
 
-### Instructions for running on device
+# Instructions for running on device
 
 If you'd like to try running on your own device, please try following these [instructions](https://facebook.github.io/react-native/docs/running-on-device#docsNav)
 
