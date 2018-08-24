@@ -11,7 +11,9 @@ Here's instructions for getting BrightID up and running after your dev environme
 
 If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
 
-If you are using `android`, keep following the instructions below.  **Every time you run `yarn`, the `BrightID-rn/node_modules/react-native-camera/android/build.gradle` gets reverted and you have to edit the file again. **
+If you are using `android`, keep following the instructions below.
+
+Every time you run `yarn`, `BrightID-rn/node_modules/react-native-camera/android/build.gradle` gets reverted and you have to edit the file again.
 
 7. open the `node_modules/react-native-camera/android` folder
 8. at the bottom of the `build.gradle` file, locate the `dependencies` object
