@@ -1,6 +1,6 @@
 In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. 
 
-Here's instructions for getting BrightID up and running:
+Here's instructions for getting BrightID up and running after your dev environment is setup:
 
 1. `cd` into the `BrightID-rn` directory
 2. make sure that `react-native-cli` is installed globally
@@ -36,14 +36,15 @@ dependencies {
 
 ### Instructions for android:
 
-1. Download [Android Studio](https://developer.android.com/studio/)
-2. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
-3. Import the `BrightID-rn/android` into android studios or open an existing project
-4. Open `Android  Virtual Device Manager`
-5. Create a new virtual device with `x86 Nougat 26`
-6. Launch an emulator running `API 26`
-7. Run the command `react-native run-android`
-8. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
+1. Download java [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+2. Download [Android Studio](https://developer.android.com/studio/)
+3. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
+4. Import the `BrightID-rn/android` into android studios or open an existing project
+5. Open `Android  Virtual Device Manager`
+6. Create a new virtual device with `x86 Nougat 26`
+7. Launch an emulator running `API 26`
+8. Run the command `react-native run-android`
+9. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
 
 
 ### Instructions for iOS:
