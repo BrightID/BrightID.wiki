@@ -5,45 +5,12 @@ In order to get started with the non-expo repo (BrightID-rn), you'll have to con
 ## Install build tools
 
 1. make sure that `react-native-cli` is installed globally
-2. make sure that `rn-nodeify` is installed globally
-3. make sure that `yarn` is installed globally
+2. make sure that `yarn` is installed globally
 
 # Update packages with `yarn`
 
-This may not be needed if no packages were changed. After a `git pull` see if it compiles without this step.
-
 4. `cd` into the `BrightID-rn` directory
 5. run `yarn`
-
-## Fix after running yarn
-
-Everytime you run `yarn` you have to run `rn-nodeify --hack`
-
-6. run `rn-nodeify --hack`
-
-## Additional fix after running yarn on Android
-
-Every time you run `yarn`, `BrightID-rn/node_modules/react-native-camera/android/build.gradle` gets reverted and you have to edit the file again.
-
-7. open the `node_modules/react-native-camera/android` folder
-8. at the bottom of the `build.gradle` file, locate the `dependencies` object
-9. replace `compileOnly` with `provided` and `implementation` with `compile` such that it looks like the following:
-
-```
-dependencies {
-  provided 'com.facebook.react:react-native:+'
-  provided 'com.facebook.infer.annotation:infer-annotation:+'
-  compile "com.google.zxing:core:3.3.0"
-  compile "com.drewnoakes:metadata-extractor:2.9.1"
-  compile "com.google.android.gms:play-services-vision:${safeExtGet('googlePlayServicesVersion', '12.0.1')}"
-  compile "com.android.support:exifinterface:${safeExtGet('supportLibVersion', '27.1.0')}"
-  compile "com.android.support:support-annotations:${safeExtGet('supportLibVersion', '27.1.0')}"
-  compile "com.android.support:support-v4:${safeExtGet('supportLibVersion', '27.1.0')}"
-}
-
-```
-
-10. run the command `react-native run-android` or `react-native run-ios` - your choice ;)
 
 # Build
 ## Build instructions for android:
@@ -56,7 +23,6 @@ dependencies {
 6. Create a new virtual device with `x86 Nougat 26`
 7. Launch an emulator running `API 26`
 8. Run the command `react-native run-android`
-9. If there is an error in the package manager after successfully launching BrightID in the emulator, try running `rn-nodeify --hack` and reloading the app. 
 
 
 ## Build instructions for iOS:
