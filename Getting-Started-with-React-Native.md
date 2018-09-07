@@ -2,12 +2,12 @@
 
 In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
 
-# Install build tools
+## Install build tools
 
 1. make sure that `react-native-cli` is installed globally
 2. make sure that `yarn` is installed globally
 
-# Update packages with `yarn`
+## Update packages with `yarn`
 
 4. `cd` into the `BrightID-rn` directory
 5. run `yarn`
