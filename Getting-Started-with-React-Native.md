@@ -16,13 +16,14 @@ In order to get started with the non-expo repo (BrightID-rn), you'll have to con
 ## Build instructions for android:
 
 1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-2. Download [Android Studio](https://developer.android.com/studio/)
-3. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
-4. Import the `BrightID-rn/android` into android studios or open an existing project
-5. Open `Android  Virtual Device Manager`
-6. Create a new virtual device with `x86 Nougat 26`
-7. Launch an emulator running `API 26`
-8. Run the command `react-native run-android`
+1. Download [Android Studio](https://developer.android.com/studio/)
+1. Download and install watchman
+1. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
+1. Import the `BrightID-rn/android` into android studios or open an existing project
+1. Open `Android  Virtual Device Manager`
+1. Create a new virtual device with `x86 Nougat 26`
+1. Launch an emulator running `API 26`
+1. Run the command `react-native run-android`
 
 
 ## Build instructions for iOS:
