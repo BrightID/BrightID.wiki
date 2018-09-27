@@ -10,7 +10,7 @@
     1. name
     1. photo
     1. User B's public key
-1. User B sends the encrypted data to the node with the first Unique retrieval code supplied by User A.
+1. User B sends the encrypted data to the node with the first Unique retrieval code.
 1. The node hosts User B's encrypted profile data indexed by the retrieval code, with a TTL of 5 minutes.
 1. User A queries the node for the data using the first retrieval code.  If the data is not yet available a web socket connection is opened to wait for the data.
 1. At the same time User B queries the node and waits for a response through an open web socket for the data indexed by the second unique retrieval code. A web socket connection is opened.
