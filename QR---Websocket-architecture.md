@@ -5,7 +5,7 @@
         1. two generated Unique retrieval codes (UUID)
         1. DNS name or ip address of server node.
 1. User B scans QR code
-1. User B ensures that it can connect to the node User A suggested, or the process is restarted
+1. User B ensures that it can connect to the node User A suggested, or the process is restarted until the users find a node they can both connect to.
 1. User B encrypts (with User A's public key) the following
     1. name
     1. photo
