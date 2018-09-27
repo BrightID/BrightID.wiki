@@ -22,7 +22,7 @@ Using this method, a server node never stores unencrypted data and never stores 
         1. name
         1. photo
         1. signed connection request (above)
-    1. User A sends the encrypted data to the node with the second retrieval code
-1. The node hosts User B's encrypted profile data indexed by the retrieval code, with a TTL of 5 minutes.
+    1. User A sends the encrypted data to the node along with the second retrieval code
+1. The node hosts User B's encrypted profile data indexed by the second retrieval code, with a TTL of 5 minutes.
 1. User B now receives the data; both Users now have each others' name, photo, and public key
 1. User B signs the connection request and sends both public keys and both signed messages to the node api for creating new connections.
