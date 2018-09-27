@@ -1,3 +1,5 @@
+Using this method, a server node never stores unencrypted data and never stores encrypted data more than 5 minutes. Further, a node never knows which public keys were used to encrypt the data it's serving.
+
 1. User A finds a server node it can connect to
 1. User A presents QR Code
     1. Contents of QR Code:
