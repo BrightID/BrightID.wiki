@@ -28,4 +28,4 @@ Using this method, a server node never stores unencrypted data and never stores 
 1. User B is notified that the file has been uploaded.
 1. User B downloads the file
 1. Both users now have each others' name, photo, and public key
-1. User B signs the connection request and sends both public keys and both signed messages to the node api endpoint for creating new connections.
+1. User B signs the connection request and sends both public keys and both signed connection requests to the node api endpoint for creating new connections.
