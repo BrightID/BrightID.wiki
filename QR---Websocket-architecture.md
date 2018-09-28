@@ -4,7 +4,7 @@ Using this method, a server node never stores unencrypted data and never stores 
 1. User A presents QR Code
     1. Contents of QR Code:
         1. User A's public key.
-        1. two generated Unique retrieval codes (UUID)
+        1. two generated Unique retrieval codes (UUID) (or just one UUID and a "1" can be appended for retrieval code 1 and a "2" can be appended for retrieval code 2)
         1. DNS name or ip address of server node.
 1. User B scans QR code
 1. User B ensures that it can connect to the node User A suggested, or the process is restarted until the users find a node they can both connect to.
