@@ -13,17 +13,19 @@ Using this method, a server node never stores unencrypted data and never stores 
     1. name
     1. photo
     1. User B's public key
-1. User B sends the encrypted data to the node with the first Unique retrieval code.
-1. The node hosts User B's encrypted profile data indexed by the retrieval code, with a TTL of 5 minutes.
-1. User A queries the node for the data using the first retrieval code.  If the data is not yet available a web socket connection is opened to wait for the data.
-1. At the same time, User B queries the node and waits for a response through an open web socket for the data indexed by the second unique retrieval code. A web socket connection is opened.
+1. User B sends the encrypted data to the node as a file named with the first retrieval code.
+1. The node hosts User B's uploaded file for a maximum of one minute before deleting it.
+1. User A queries the node for the data using the first retrieval code. If the data is not yet available a web socket connection is opened to wait. User A is notified once the file is available to download.
+1. At the same time, User B queries the node and waits for a web socket response through an open web socket for the arrival of the next file which will be named as the second unique retrieval code.
 1. After User A has User B's data
     1. User A creates a connection request (to connect User A to User B in the graph) and signs it.
     1. User A encrypts (with User B's public key) the following
         1. name
         1. photo
         1. signed connection request (above)
-    1. User A sends the encrypted data to the node along with the second retrieval code
-1. The node hosts User B's encrypted profile data indexed by the second retrieval code, with a TTL of 5 minutes.
-1. User B now receives the data; both Users now have each others' name, photo, and public key
-1. User B signs the connection request and sends both public keys and both signed messages to the node api for creating new connections.
+    1. User A sends the encrypted data to the node as a file named with the second retrieval code
+1. The node hosts User A's uploaded file for a maximum of one minute before deleting it.
+1. User B is notified that the file has been uploaded.
+1. User B downloads the file
+1. Both users now have each others' name, photo, and public key
+1. User B signs the connection request and sends both public keys and both signed messages to the node api endpoint for creating new connections.
