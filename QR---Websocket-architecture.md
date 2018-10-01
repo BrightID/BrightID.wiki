@@ -6,7 +6,7 @@ Using this method, a server node never stores unencrypted data and never stores 
         1. User A's public key.
         1. A generated Unique retrieval code (UUID)
             1. Two unique retrieval codes will be needed later, but these are created simply by appending "1" to the generated UUID to create the first code, and appending "2" to create the second code.
-        1. DNS name or ip address of a server node to which A can connect.
+        1. ip address of a server node to which A can connect.
 1. User B scans QR code
 1. User B ensures that it can connect to the node User A suggested, or the process is restarted until the users find a node they can both connect to.
 1. User B encrypts (with User A's public key) the following
