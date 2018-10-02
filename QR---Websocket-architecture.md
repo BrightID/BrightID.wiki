@@ -14,11 +14,11 @@ Using this method, a server node never stores unencrypted data and never stores 
    1. name
    1. photo
    1. user A's brightID public key
-1. User A sends the encrypted data (as an encoded string--this is easier than a file, right?) to the node server with the first unique retrieval code (UUID + "1")
+1. User A sends the encrypted data (as an encoded string--this is easier than multipart/form-data, right?) to the node server with the first unique retrieval code (UUID + "1")
 1. The node stores the string for a maximum of one minute (this is a guess) before deleting it.
 1. User B scans the QR code
 1. User B ensures that it can connect to the node User A suggested, or the process is restarted until the users find a node they can both connect to.
-1. User B queries the node for the data using the first retrieval code. If the data is not yet available, a web socket connection is opened to wait.
+1. User B queries the node for the data using the first retrieval code. If the data is not yet available, a web socket connection is opened to wait. (The server can send a url to get the data, or the data itself, whichever makes sense.)
 1. User B verifies that the downloaded name and photo match what they expected.
 1. User B creates a connection request (to connect User A to User B in the graph) and signs it.
 1. User B encrypts (with the shared AES key) the following
@@ -27,8 +27,8 @@ Using this method, a server node never stores unencrypted data and never stores 
     1. user B's brightID public key
     1. timestamp used to create the connection request
     1. signed connection request (above)
-1. User B sends the encrypted data (as an encoded string--this is easier than a file, right?) to the node server with the second unique retrieval code (UUID + "2")
-1. User A queries the node for the data using the second retrieval code. If the data is not yet available, a web socket connection is opened to wait.
+1. User B sends the encrypted data (as an encoded string--this is easier than multipart/form-data, right?) to the node server with the second unique retrieval code (UUID + "2")
+1. User A queries the node for the data using the second retrieval code. If the data is not yet available, a web socket connection is opened to wait. (The server can send a url to get the data, or the data itself, whichever makes sense.)
 1. After User A has User B's data
     1. User A creates an identical connection request (to connect User A to User B in the graph) and signs it. 
     1. User A sends both public keys and both signed connection requests to the node api endpoint for creating new connections.
