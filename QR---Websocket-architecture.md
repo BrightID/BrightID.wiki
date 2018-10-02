@@ -25,6 +25,7 @@ Using this method, a server node never stores unencrypted data and never stores 
     1. name
     1. photo
     1. user B's brightID public key
+    1. timestamp used to create the connection request
     1. signed connection request (above)
 1. User B sends the encrypted data (as an encoded string--this is easier than a file, right?) to the node server with the second unique retrieval code (UUID + "2")
 1. User A queries the node for the data using the second retrieval code. If the data is not yet available, a web socket connection is opened to wait.
