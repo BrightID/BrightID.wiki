@@ -6,7 +6,7 @@ Using this method, a server node never stores unencrypted data and never stores 
     1. the "InitializationVector" used to generate the AES key can be the unique retrieval code
 1. User A presents QR Code
     1. Contents of QR Code:
-        1. AES key(or a random 16 byte shared secret that was used to create the key) 16 bytes
+        1. AES key (or a random 16 byte shared secret that was used to create the key) 16 bytes
         1. retrieval code 16 bytes
             1. Two unique retrieval codes will be needed later, but these are created simply by appending "1" to the generated retrieval code to create the first code, and appending "2" to create the second code.
         1. ip address of a server node to which A can connect. 4 bytes
