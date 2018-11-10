@@ -120,11 +120,10 @@ To create a group, the user will click the "plus" icon on the Groups screen. Eac
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
 
 ## Create Group - Co-founder Approval
-Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. 
-* The other two-cofounders can then approve or reject co-founding the group. 
-* After the group is accepted by all three co-founders, the group will officially be created, and will begin to become eligible for others to join.
-* If any of the co-founders rejected the group being created, then the previously confirmed co-founders will become notified, and the group request will be deactivated. The group creator will have to execute the Create action again to create the group.
-* While a group is still in the "pending" stage--i.e. one or two, but not three co-founders have not accepted it, there needs to be an option to Cancel or Withdraw the creation.
+Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. The group will also be clearly labeled "new."
+* The other two co-founders can then join the group as normal. 
+* After the group is join by all three co-founders, the group will lose its "new" status and will begin to become eligible for others to join.
+* If any of the co-founders decline to join the group (x button), then the group is deleted for all three co-founders. The group creator will have to execute the Create action again to create the group.
 
 | Mockup  10 |
 | --------- | 
