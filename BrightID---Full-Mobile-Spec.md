@@ -83,8 +83,8 @@ The Groups screen will display eligible groups, current groups, ability to searc
 
 
 ## View Group
-* Group Avatar (auto-generated using the photos of three founders or members known to the user)
-* Group Name (names of the three founders or three other members known to the user)
+* Group Avatar (auto-generated using the photos of three founders or other members known to the user)
+* Group Name (names of three founders or other members known to the user)
 * Group Score.  See [__individuality score__](#individuality-score) and [__how to increase a group's score__](#how-to-increase-a-groups-score).
 
 | Mockup  7 |
