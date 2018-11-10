@@ -5,16 +5,14 @@ BrightID has two main uses:
 * To help users become verified as a unique individual
 * To connect users to apps that offer added benefits for being verified as unique
 
-### Trust Score
+### Individuality Score
 
-A user's _trust score_ is what other apps look at to determine a user's uniqueness.  Different apps may have different trust score requirements.  A user's trust score is derived from the groups they belong to.
+A user's individuality score (also called a “brightID score” or just “score”) is what applications look at to determine that a user only has one account in their system--the higher the score (on a scale of 0 to 100), the higher the likelihood that the user exists only once in the system. Different apps may have different score requirements. If an user’s score is too low, it’s an indication of duplicate accounts, and they may be blocked from using the app.
 
-To receive a trust score, the user must belong to one or more groups.  Each group has its own trust score.  A user's trust score is the average of the trust scores of their highest- and lowest-scoring groups.  User's can view a group's trust score before deciding whether to join it, keeping in mind that a user's own actions in community-building could increase a group's score.
+To receive a score, a user must belong to one or more groups. Each group has its own score. The score of a user’s highest-scoring group becomes a user's individual score. Groups can be created with as few as three users.
 
-#### How to Increase a Group's Trust Score
-A group's trust score is determined by its connectivity to other groups with high trust scores. The better connected your members are, the higher your group's score will be. 
-
-Encourage members of your groups to make more connections outside of the group.
+#### How to Increase a Group's Score
+A group's score is determined by its connectivity to other groups with high scores. The better connected a group’s members are, the higher its score will be.
 
 ## Onboarding
 * When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
@@ -38,7 +36,7 @@ Encourage members of your groups to make more connections outside of the group.
 Display the following:
 * Avatar
 * Name
-* Trust Score
+* Score
 * Number of connections
 * Number of groups
 * Connect (action)
@@ -85,7 +83,7 @@ The Groups screen will display eligible groups, current groups, ability to searc
 ## View Group
 * Group Avatar (can be auto-generated based on existing connections)
 * Group Name (names of 3 people the person knows in the group. Can be customized)
-* Group Trust Score.  See [__trust score__](#trust-score) and [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
+* Group Score.  See [__trust score__](#trust-score) and [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
 
 | Mockup  7 |
 | --------- | 
