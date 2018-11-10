@@ -71,7 +71,7 @@ Suggested Usage: The user is expected to review their connections for duplicates
 
 ## Groups
 The Groups screen will display eligible groups, current groups, ability to search, and a way to create new groups.
-* Once you've made enough connections to existing members of a group, you'll be automatically invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once you've joined, it will move to the _Current_ section.
+* Once the user has made enough connections to existing members of a group, the user will be automatically invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once the user joined, it will move to the _Current_ section.
 * If "X" is selected for a group, it's buried at the bottom of the "eligible" list in case the user changes their mind.
   * Exception: if the group is "new" (not all founders have joined yet), it will be deleted for everyone.
 * Eligible Groups are marked "new" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal.
@@ -92,7 +92,10 @@ The Groups screen will display eligible groups, current groups, ability to searc
 | ![View Group](https://github.com/BrightID/BrightID/blob/master/images/View%20Group.png?raw=true) |
 
 ## View Group - Actions
-After clicking the three dots on the View Group screen, action items will be displayed: Leave Group, Display Rules, Customize Group
+After clicking the three dots on the View Group screen, an action item will be displayed: Leave Group
+
+## Group Member - Actions
+After clicking the three dots next to a group member, an action item will be displayed: Flag for Removal. The reason can be "Duplicate", "Fake", or "Deceased". A flagged user is marked with a caution icon in group lists and connection lists to alert other users. After being flagged for removal by two group members, a user is removed from a group and can never rejoin it.
 
 | Mockup  8 |
 | --------- | 
