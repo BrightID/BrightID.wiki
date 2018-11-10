@@ -113,7 +113,7 @@ This displays the minimum number of connections to group members needed to join 
 * There is no way for a person to remove you from a group. It is all automated.
 
 ## Create Group - Select Co-founders
-To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. There will be a two step process to create a group. First, the user will choose two co-founders from their list of connections. 
+To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. The group's creator will choose two co-founders from their list of connections. 
 
 | Mockup  9 |
 | --------- | 
@@ -124,11 +124,6 @@ Only one of the co-founders will execute the "create" action. The other two co-f
 * The other two co-founders can then join the group as normal. 
 * After the group is join by all three co-founders, the group will lose its "new" status and will begin to become eligible for others to join.
 * If any of the co-founders decline to join the group (x button), then the group is deleted for all three co-founders. The group creator will have to execute the Create action again to create the group.
-
-| Mockup  10 |
-| --------- | 
-| ![Co-founder review](https://github.com/BrightID/BrightID/blob/master/images/Review%20Group.png?raw=true) |
-
 
 ## Authorizing other Applications
 
