@@ -83,9 +83,9 @@ The Groups screen will display eligible groups, current groups, ability to searc
 
 
 ## View Group
-* Group Avatar (can be auto-generated based on existing connections)
-* Group Name (names of the 3 founders)
-* Group Score.  See [__trust score__](#trust-score) and [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
+* Group Avatar (auto-generated using the photos of three founders or members known to the user)
+* Group Name (names of the three founders or three other members known to the user)
+* Group Score.  See [__individuality score__](#individuality-score) and [__how to increase a group's score__](#how-to-increase-a-groups-score).
 
 | Mockup  7 |
 | --------- | 
@@ -101,7 +101,7 @@ After clicking the three dots on the View Group screen, action items will be dis
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
 * After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
-* After leaving or being removed from a group it will no longer influence your trust score.
+* After leaving or being removed from a group, it will no longer influence a user's score.
 
 ## Create Group
 ### Select Co-founders
@@ -114,11 +114,11 @@ To create a group, the user will click the "plus" icon on the Groups screen. Eac
 ### Co-founder Approval
 Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. The group will also be clearly labeled "new."
 * The other two co-founders can then join the group as normal. 
-* After the group is join by all three co-founders, the group will lose its "new" status and will begin to become eligible for others to join.
+* After the group is join by all three co-founders, the group will lose its "new" status and will become eligible for anyone having over 50% connectivity to existing members to join.
 * If any of the co-founders decline to join the group (x button), then the group is deleted for all three co-founders. The group creator will have to execute the Create action again to create the group.
 
 ## Authorizing other Applications
 
-You can use BrightID to grant other applications the ability to look up your trust score (without needing to share any other information about yourself).  That application can then extend privileges to you based on your trust score.
+You can use BrightID to grant other applications the ability to look up your score (without needing to share any other information about yourself). That application can then extend privileges to you based on your score.
 
-We will publish best-practices for businesses to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
+We have published [best-practices]( for applications to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
