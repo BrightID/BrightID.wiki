@@ -69,11 +69,13 @@ Suggested Usage: The user is expected to review their connections for duplicates
 | --------- | 
 | ![Connections](https://github.com/BrightID/BrightID/blob/master/images/Connections.png?raw=true) |
 
-
-
 ## Groups
 The Groups screen will display eligible groups, current groups, ability to search, and a way to create new groups.
 * Once you've made enough connections to existing members of a group, you'll be automatically invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once you've joined, it will move to the _Current_ section.
+* If "X" is selected for a group, it's buried at the bottom of the "eligible" list in case the user changes their mind.
+  * Exception: if the group is "new" (not all founders have joined yet), it will be deleted for everyone.
+* Eligible Groups are marked "new" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal.
+  * If a user has already joined a "new" group, but the other co-founders haven't it will be marked "waiting for co-founders".
 
 | Mockup  6 |
 | --------- | 
@@ -82,7 +84,7 @@ The Groups screen will display eligible groups, current groups, ability to searc
 
 ## View Group
 * Group Avatar (can be auto-generated based on existing connections)
-* Group Name (names of 3 people the person knows in the group. Can be customized)
+* Group Name (names of the 3 founders)
 * Group Score.  See [__trust score__](#trust-score) and [__how to increase a group's trust score__](#how-to-increase-a-groups-trust-score).
 
 | Mockup  7 |
@@ -96,28 +98,20 @@ After clicking the three dots on the View Group screen, action items will be dis
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Action%20Menu.png?raw=true) |
 
-
-### Customize Group
-User can give the group a custom name and image. This is only stored on their phone and not shared with anyone. This means different user's that belong to the group can store different nicknames and images for it locally. This functions similar to a contact book on a mobile phone.
-
-### Display Rules
-This displays the minimum number of connections to group members needed to join the group, and the minimum number of connections to group members needed to remain in the group.  It also shows how many connections you have to members of the group.
-
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
 * After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
-* You may also be automatically removed from a group if you fail to keep up a minimum number connections with members.  This can happen as a group grows or if members remove their connections with you.
-* After leaving or being automatically removed from a group it will no longer influence your trust score.
-* There is no way for a person to remove you from a group. It is all automated.
+* After leaving or being removed from a group it will no longer influence your trust score.
 
-## Create Group - Select Co-founders
+## Create Group
+### Select Co-founders
 To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. The group's creator will choose two co-founders from their list of connections. 
 
 | Mockup  9 |
 | --------- | 
 | ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
 
-## Create Group - Co-founder Approval
+### Co-founder Approval
 Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. The group will also be clearly labeled "new."
 * The other two co-founders can then join the group as normal. 
 * After the group is join by all three co-founders, the group will lose its "new" status and will begin to become eligible for others to join.
