@@ -71,11 +71,11 @@ Suggested Usage: The user is expected to review their connections for duplicates
 
 ## Groups
 The Groups screen will display eligible groups, current groups, ability to search, and a way to create new groups.
-* Once the user has made enough connections to existing members of a group, the user will be automatically invited to join.  The group will appear in the _Eligible_ section of the _groups_ tab.  Once the user joined, it will move to the _Current_ section.
+* Once the user has made enough connections to existing members of a group, the user will be automatically invited to join. The group will appear in the _Eligible_ section of the _groups_ tab.  Once the user joined, it will move to the _Current_ section.
 * If "X" is selected for a group, it's buried at the bottom of the "eligible" list in case the user changes their mind.
-  * Exception: if the group is "new" (not all founders have joined yet), it will be deleted for everyone.
-* Eligible Groups are marked "new" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal.
-  * If a user has already joined a "new" group, but the other co-founders haven't it will be marked "waiting for co-founders".
+* Eligible Groups are marked "awaiting co-founders" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal. Groups in the founding stage don't have a score yet.
+  * Groups "awaiting co-founders" can be quick joined from Groups display screen
+  * There is a "Review Group" screen where groups in the founding stage can be joined or canceled by any of the co-founders
 
 | Mockup  6 |
 | --------- | 
