@@ -11,7 +11,7 @@ A user's individuality score (also called a “brightID score” or just “scor
 
 To receive a score, a user must belong to one or more groups. Each group has its own score. The score of a user’s highest-scoring group becomes a user's individual score. This means that belonging to more groups has the potential to raise one's score.
 
-[Groups can be created with as few as three users.](#create_group).
+[Groups can be created with as few as three users.](#create-group).
 
 ## Onboarding
 * When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
