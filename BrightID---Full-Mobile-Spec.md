@@ -9,10 +9,9 @@ BrightID has two main uses:
 
 A user's individuality score (also called a “brightID score” or just “score”) is what applications look at to determine that a user only has one account in their system--the higher the score (on a scale of 0 to 100), the higher the likelihood that the user exists only once in the system. Different apps may have different score requirements. If an user’s score is too low, it’s an indication of duplicate accounts, and they may be blocked from using the app.
 
-To receive a score, a user must belong to one or more groups. Each group has its own score. The score of a user’s highest-scoring group becomes a user's individual score. Groups can be created with as few as three users.
+To receive a score, a user must belong to one or more groups. Each group has its own score. The score of a user’s highest-scoring group becomes a user's individual score. This means that belonging to more groups has the potential to raise one's score.
 
-#### How to Increase a Group's Score
-A group's score is determined by its connectivity to other groups with high scores. The better connected a group’s members are, the higher its score will be.
+[Groups can be created with as few as three users.](#create_group).
 
 ## Onboarding
 * When you first run BrightID, you will see an onboarding flow. There will be items in a carousel that include an icon, a heading and subtext.
