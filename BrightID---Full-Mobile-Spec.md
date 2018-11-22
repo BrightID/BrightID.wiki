@@ -22,7 +22,7 @@ To receive a score, a user must belong to one or more groups. Each group has its
 | ![Onboarding Flow](https://github.com/BrightID/BrightID/blob/master/images/Onboarding%20Flow.png?raw=true) |
 
 ## Sign up
-* The user will be asked to add a photo and enter a name (or nym) for themselves. This is what will be sent to other users to help them manage their connections.
+* The user will be asked to add a photo and enter their name. This is what will be sent to other users to help them manage their connections.
 * The user's name and image won't be stored on servers or sent to apps.
 * Clicking the ``?`` icon will take the user back to the ``Onboarding`` screen.
 
@@ -46,13 +46,11 @@ Display the following:
 
 
 ## Making a Connection
-Connections can be established by two people by meeting in person. 
+Connections can be established by two people by meeting in person, or over video chat. 
 * Both users need to have the BrightID app installed.
-* Each user will open BrightID and hit ``connect`` on the ``Home`` screen. They will see the other person's name and image under ``Nearby People``.
-* They each tap the other person's image and then hit ``confirm``. 
-* If something looks wrong, they can hit ``cancel`` and start again.
-* The other user will also have to tap you and hit ``confirm``. 
-* After two parties have confirmed, the connection is established.
+* One user will click "create" to generate an on-screen QR code
+* The other user will scan the code.
+* After the two parties have confirmed, the connection is established.
 
 | Mockup  4 |
 | --------- | 
