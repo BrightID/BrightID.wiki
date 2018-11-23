@@ -89,24 +89,30 @@ The Groups screen will display eligible groups, current groups, ability to searc
 | --------- | 
 | ![Group Review - Creator](https://github.com/BrightID/BrightID/blob/master/images/Review%20Group%20-%20original%20founder.png?raw=true) |
 
-    * Other co-founders see the message "You have been invited to co-found a group!" and options to "reject invite" or "accept invite."
+Other co-founders see the message "You have been invited to co-found a group!" and options to "reject invite" or "accept invite."
 
 | Mockup  9 |
 | --------- | 
 | ![Group Review - Other Founder](https://github.com/BrightID/BrightID/blob/master/images/Review%20Group.png?raw=true) |
 
-      * Rejecting an invite has a confirmation dialog informing the user that doing so will cancel the group.
+Rejecting an invite has a confirmation dialog informing the user that doing so will cancel the group.
 
 | Mockup  10 |
 | --------- | 
 | ![Reject Invite Confirmation](https://github.com/BrightID/BrightID/blob/master/images/Reject%20Invite%20Confirmation.png?raw=true) |
+
+There are four possible displays for eligible groups as show below.  The first (A) is a regular group that hasn't been declined or joined.  The second (B) is a group in the founding stage where the user is invited by the creator to be a co-founder, but hasn't joined yet.  The third (C, D) is a group in the founding stage where the user has joined (or created) the group.  The fourth (E) is a group the user has declined; these appear at the bottom of the list, but aren't fully removed.  Joined groups are moved to the "CURRENT" section.
+
+| Mockup  11 |
+| --------- | 
+| ![Eligible Groups Variations](https://github.com/BrightID/BrightID/blob/master/images/Eligible%20groups%20variations.png?raw=true) |
 
 ## View Group
 * Group Avatar (auto-generated using the photos of two or three founders or other members known to the user)
 * Group Name (names of two or three founders or other members known to the user)
 * Group Score.  See [__individuality score__](#individuality-score) and [__how to increase a group's score__](#how-to-increase-a-groups-score).
 
-| Mockup  11 |
+| Mockup  12 |
 | --------- | 
 | ![View Group](https://github.com/BrightID/BrightID/blob/master/images/View%20Group.png?raw=true) |
 
@@ -116,31 +122,30 @@ After clicking the three dots on the View Group screen, an action item will be d
 ## Group Member - Actions
 After clicking the three dots next to a group member, an action item will be displayed: Flag for Removal. The reason can be "Duplicate", "Fake", or "Deceased". A flagged user is marked with a caution icon in group lists and connection lists to alert other users. After being flagged for removal by two group members, a user is removed from a group and can never rejoin it.
 
-| Mockup  8 |
+| Mockup  13|
 | --------- | 
-| ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Action%20Menu.png?raw=true) |
+| ![Group Member Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Member%20Actions.png?raw=true) |
 
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
 * After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
 * After leaving or being removed from a group, it will no longer influence a user's score.
 
+| Mockup  14 |
+| --------- | 
+| ![Group Action Menu](https://github.com/BrightID/BrightID/blob/master/images/Group%20Action%20Menu.png?raw=true) |
+
+
 ## Create Group
 ### Select Co-founders
 To create a group, the user will click the "plus" icon on the Groups screen. Each group is uniquely identified by its three co-founders, i.e. three co-founders can't create more than one group. The group's creator will choose two co-founders from their list of connections. 
 
-| Mockup  9 |
+| Mockup  15 |
 | --------- | 
-| ![Group Actions](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
-
-### Co-founder Approval
-Only one of the co-founders will execute the "create" action. The other two co-founders will see the group displayed in the "Eligible" list on the "Groups" screen in addition to a notification. The group will also be clearly labeled "new."
-* The other two co-founders can then join the group as normal. 
-* After the group is join by all three co-founders, the group will lose its "new" status and will become eligible for anyone having over 50% connectivity to existing members to join.
-* If any of the co-founders decline to join the group (x button), then the group is deleted for all three co-founders. The group creator will have to execute the Create action again to create the group.
+| ![Group Co-Founders](https://github.com/BrightID/BrightID/blob/master/images/New%20Group%20-%20Co-founders.png?raw=true) |
 
 ## Authorizing other Applications
 
-You can use BrightID to grant other applications the ability to look up your score (without needing to share any other information about yourself). That application can then extend privileges to you based on your score.
+A user can grant other applications the ability to look up their score (without needing to share any other information such as name or photo). That application can then extend privileges based on the score.
 
-We have published [best-practices]( for applications to help them avoid associating BrightIDs with information that could expose someone's real identity--such as names or chat logs.
+There are [best-practices](https://docs.google.com/document/d/1dlQDz8SyOcXtR8azNVDBA3MiElNuTneuU5Uu5RQG55s/edit#heading=h.wga15rzc2f0g) for applications to help them avoid associating brightID public keys with information that could expose someone's real identity--such as names or chat logs.
