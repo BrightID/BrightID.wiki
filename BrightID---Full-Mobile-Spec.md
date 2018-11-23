@@ -110,7 +110,7 @@ There are four possible displays for eligible groups as show below.  The first (
 ## View Group
 * Group Avatar (auto-generated using the photos of two or three founders or other members known to the user)
 * Group Name (names of two or three founders or other members known to the user)
-* Group Score.  See [__individuality score__](#individuality-score) and [__how to increase a group's score__](#how-to-increase-a-groups-score).
+* Group Score.
 
 | Mockup  12 |
 | --------- | 
