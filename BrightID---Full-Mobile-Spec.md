@@ -101,7 +101,7 @@ Rejecting an invite has a confirmation dialog informing the user that doing so w
 | --------- | 
 | ![Reject Invite Confirmation](https://github.com/BrightID/BrightID/blob/master/images/Reject%20Invite%20Confirmation.png?raw=true) |
 
-There are four possible displays for eligible groups as show below.  The first (A) is a regular group that hasn't been declined or joined.  The second (B) is a group in the founding stage where the user is invited by the creator to be a co-founder, but hasn't joined yet.  The third (C, D) is a group in the founding stage where the user has joined (or created) the group.  The fourth (E) is a group the user has declined; these appear at the bottom of the list, but aren't fully removed.  Joined groups are moved to the "CURRENT" section.
+There are four possible displays for eligible groups as show below.  The first (A) is a regular group that hasn't been declined or joined.  The second (B) is a group in the founding stage where the user is invited by the creator to be a co-founder, but hasn't joined yet.  The third (C, D) is a group in the founding stage where the user has joined (or created) the group.  The fourth (E) is a regular group the user has declined; these appear at the bottom of the list, but aren't fully removed.  Joined groups are moved to the "CURRENT" section.
 
 | Mockup  11 |
 | --------- | 
