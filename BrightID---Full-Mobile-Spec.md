@@ -119,22 +119,21 @@ There are four possible displays for eligible groups as show below.  The first (
 ## View Group - Actions
 After clicking the three dots on the View Group screen, an action item will be displayed: Leave Group
 
-## Group Member - Actions
-After clicking the three dots next to a group member, an action item will be displayed: Flag for Removal. The reason can be "Duplicate", "Fake", or "Deceased". A flagged user is marked with a caution icon in group lists and connection lists to alert other users. After being flagged for removal by two group members, a user is removed from a group and can never rejoin it.
-
-| Mockup  13|
-| --------- | 
-| ![Group Member Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Member%20Actions.png?raw=true) |
-
 ### Leaving a Group
 * A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
 * After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
 * After leaving or being removed from a group, it will no longer influence a user's score.
 
-| Mockup  14 |
+| Mockup  13 |
 | --------- | 
 | ![Group Action Menu](https://github.com/BrightID/BrightID/blob/master/images/Group%20Action%20Menu.png?raw=true) |
 
+## Group Member - Actions
+After clicking the three dots next to a group member, an action item will be displayed: Flag for Removal. The reason can be "Duplicate", "Fake", or "Deceased". A flagged user is marked with a caution icon in group lists and connection lists to alert other users. After being flagged for removal by two group members, a user is removed from a group and can never rejoin it.
+
+| Mockup  14|
+| --------- | 
+| ![Group Member Actions](https://github.com/BrightID/BrightID/blob/master/images/Group%20Member%20Actions.png?raw=true) |
 
 ## Create Group
 ### Select Co-founders
