@@ -68,29 +68,45 @@ In the _Connections_ tab, the user's current connections will be displayed. Clic
 
 Suggested Usage: The user is expected to review their connections for duplicates.  Connections are ordered such that two similar connections will appear next to each other.  If there's a duplicate in their connections, they should arrange a meeting in person and see which connection comes up when they use the BrightID app, and remove the other one. If it's impossible to meet in person, it is suggested to remove both connections. The users need to beware of individuals they don't know well attempting to make a connection -- especially if they do so in a way that bypasses the normal, in-person operation of BrightID.
 
-| Mockup  5 |
+| Mockup  6 |
 | --------- | 
 | ![Connections](https://github.com/BrightID/BrightID/blob/master/images/Connections.png?raw=true) |
 
 ## Groups
 The Groups screen will display eligible groups, current groups, ability to search, and a way to create new groups.
-* Once the user has made enough connections to existing members of a group, the user will be automatically invited to join. The group will appear in the _Eligible_ section of the _groups_ tab.  Once the user joined, it will move to the _Current_ section.
-* If "X" is selected for a group, it's buried at the bottom of the "eligible" list in case the user changes their mind.
-* Eligible Groups are marked "awaiting co-founders" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal. Groups in the founding stage don't have a score yet.
-  * Groups "awaiting co-founders" can be quick joined from Groups display screen
-  * There is a "Review Group" screen where groups in the founding stage can be joined or canceled by any of the co-founders
 
-| Mockup  6 |
+| Mockup  7 |
 | --------- | 
 | ![Groups](https://github.com/BrightID/BrightID/blob/master/images/Groups.png?raw=true) |
 
+* Once the user has made enough connections to existing members of a group, the user will be automatically invited to join. The group will appear in the _Eligible_ section of the _groups_ tab.  Once the user joins, it will move to the _Current_ section.
+* If "X" is selected for a group, it's buried at the bottom of the "eligible" list in case the user changes their mind.
+* Eligible Groups are marked "awaiting co-founders" if not all the founders have joined yet. The [creator of the group](#create-group) is automatically joined. Other founders need to join as normal. Groups in the founding stage don't have a score yet.
+  * Clicking on a group that is "awaiting co-founders" takes the user to a "Review Group" screen where groups in the founding stage can be joined or canceled.
+    * The original creator sees the message "You have created this group and are awaiting co-founders." and an option to "Cancel Group"
+
+| Mockup  8 |
+| --------- | 
+| ![Group Review - Creator](https://github.com/BrightID/BrightID/blob/master/images/Review%20Group%20-%20original%20founder.png?raw=true) |
+
+    * Other co-founders see the message "You have been invited to co-found a group!" and options to "reject invite" or "accept invite."
+
+| Mockup  9 |
+| --------- | 
+| ![Group Review - Other Founder](https://github.com/BrightID/BrightID/blob/master/images/Review%20Group.png?raw=true) |
+
+      * Rejecting an invite has a confirmation dialog informing the user that doing so will cancel the group.
+
+| Mockup  10 |
+| --------- | 
+| ![Reject Invite Confirmation](https://github.com/BrightID/BrightID/blob/master/images/Reject%20Invite%20Confirmation.png?raw=true) |
 
 ## View Group
 * Group Avatar (auto-generated using the photos of two or three founders or other members known to the user)
 * Group Name (names of two or three founders or other members known to the user)
 * Group Score.  See [__individuality score__](#individuality-score) and [__how to increase a group's score__](#how-to-increase-a-groups-score).
 
-| Mockup  7 |
+| Mockup  11 |
 | --------- | 
 | ![View Group](https://github.com/BrightID/BrightID/blob/master/images/View%20Group.png?raw=true) |
 
