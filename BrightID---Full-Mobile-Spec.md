@@ -120,7 +120,6 @@ There are four possible displays for eligible groups as show below.  The first (
 After clicking the three dots on the View Group screen, an action item will be displayed: Leave Group
 
 ### Leaving a Group
-* A user can leave a group at any time from the _View Group_ screen. The user will click the action icon in the top corner and then select 'Leave Group'
 * After a user leaves a group, it will move from the _Current_ section to the _Eligible_ section. (The user will be able to join it again)
 * After leaving or being removed from a group, it will no longer influence a user's score.
 
