@@ -49,12 +49,18 @@ Display the following:
 Connections can be established by two people by meeting in person, or over video chat. 
 * Both users need to have the BrightID app installed.
 * One user will click "create" to generate an on-screen QR code
-* The other user will scan the code.
-* After the two parties have confirmed, the connection is established.
 
 | Mockup  4 |
 | --------- | 
-| ![Home](https://github.com/BrightID/BrightID/blob/master/images/Home%20-%20Nearby.png?raw=true) |
+| ![Home](https://github.com/BrightID/BrightID/blob/master/images/Home%20-%20New%20Connection%202.png?raw=true) |
+
+* The other user will scan the code.
+
+| Mockup  5 |
+| --------- | 
+| ![Scan QR Connection](https://github.com/BrightID/BrightID/blob/master/images/Home%20-%20New%20Connection%201.png?raw=true) |
+
+* After the users confirm that the name and photo of the other user matches what's expected, the connection is created.
 
 ## Connections
 
