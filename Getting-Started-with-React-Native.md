@@ -1,6 +1,6 @@
 # Local environment setup
 
-In order to get started with the non-expo repo (BrightID-rn), you'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
+You'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
 
 ## Install build tools
 
@@ -19,7 +19,7 @@ In order to get started with the non-expo repo (BrightID-rn), you'll have to con
 1. Download [Android Studio](https://developer.android.com/studio/)
 1. Download and install watchman
 1. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
-1. Import the `BrightID-rn/android` into android studios or open an existing project
+1. Import the `BrightID/android` directory into android studio or open an existing project
 1. Open `Android  Virtual Device Manager`
 1. Create a new virtual device with `x86 Nougat 26`
 1. Launch an emulator running `API 26`
