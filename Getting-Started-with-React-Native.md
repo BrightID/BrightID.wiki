@@ -18,6 +18,7 @@ You'll have to configure your local environment with xcode and / or android stud
 1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 1. Download [Android Studio](https://developer.android.com/studio/)
 1. Download and install watchman
+    1. You might have to start watchman manually with `watchman watch .` in the `BrightID` directory.
 1. In the SDK manager,  download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 1. Import the `BrightID/android` directory into android studio or open an existing project
 1. Open `Android  Virtual Device Manager`
