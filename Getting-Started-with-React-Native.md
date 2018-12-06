@@ -9,7 +9,7 @@ You'll have to configure your local environment with xcode and / or android stud
 
 ## Update packages with `yarn`
 
-4. `cd` into the `BrightID-rn` directory
+4. `cd` into the `BrightID` sub-directory of `BrightID` (e.g. `BrightID\BrightID`)
 5. run `yarn`
 
 # Build
