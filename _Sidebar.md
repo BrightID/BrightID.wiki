@@ -5,4 +5,5 @@
 ### UI Spec
 * [Full Spec](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec)
 * [Making a Connection](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec#making-a-connection)
+### Architecture
 * [QR Websocket Architecture](https://github.com/BrightID/BrightID/wiki/QR---Websocket-architecture)
