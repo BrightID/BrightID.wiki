@@ -1,7 +1,7 @@
 Using this method, a server node never stores unencrypted data and never stores encrypted data more than 5 minutes. Further, a node never knows which public keys were used to encrypt the data it's serving.
 
 1. User A finds a server node it can connect to
-1. User A generates a unique retrieval code (UUID) 16 bytes of random data.
+1. User A generates a unique retrieval code (UUID) 9 bytes of random data.
 1. User A generates a random 128 bit AES key that will be used one-time for sharing data with User B
     1. the "InitializationVector" used to generate the AES key can be the unique retrieval code
 1. User A presents QR Code
