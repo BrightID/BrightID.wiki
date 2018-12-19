@@ -25,7 +25,7 @@ You'll have to configure your local environment with xcode and / or android stud
 1. Create a new virtual device with `x86 Nougat 26`
 1. Launch an emulator running `API 26`
 1. Run the command `react-native run-android --appIdSuffix debug`
-    1. If the Metro Bundler shows `0.0%`, close the bundler and run `react-native run-android` again.
+    1. If the Metro Bundler shows `0.0%`, close the bundler and run the above command again.
 
 ## Build instructions for iOS:
 
