@@ -24,7 +24,7 @@ You'll have to configure your local environment with xcode and / or android stud
 1. Open `Android  Virtual Device Manager`
 1. Create a new virtual device with `x86 Nougat 26`
 1. Launch an emulator running `API 26`
-1. Run the command `react-native run-android --appIdSuffix 'debug'`
+1. Run the command `react-native run-android` 
     1. If the Metro Bundler shows `0.0%`, close the bundler and run `react-native run-android` again.
 
 ## Build instructions for iOS:
@@ -39,6 +39,7 @@ If you're using `ios`, run `react-native run-ios` in the terminal to launch the 
 
 # Instructions for running on device
 
-If you'd like to try running on your own device, please try following these [instructions](https://facebook.github.io/react-native/docs/running-on-device#docsNav)
+1. If you'd like to try running on your own device, please try following these [instructions](https://facebook.github.io/react-native/docs/running-on-device#docsNav)
+2. Run the command `react-native run-android` with the `--appIdSuffix debug` option
 
 In Xcode - if you run into an error with react native camera associated with recursive headers - try to locate the react-native-camera module in xcode - which should be linked when you click `RNCamera` above the error message - double click `<Multiple values>` next to `Framework Search Paths` - you should see three paths `$(SRCROOT)/../../../ios`, `${BUILT_PRODUCTS_DIR}`, and `$(SRCROOT)/../../ios` labeled as recursive - click recursive and change it to `non-recursive` for each path
