@@ -1,4 +1,5 @@
 ### Development
+* [Git Branching Strategy](https://github.com/BrightID/BrightID/wiki/Git-Branching-Strategy)
 * [Getting started with React Native](https://github.com/BrightID/BrightID/wiki/Getting-Started-with-React-Native)
 * [React Native Project Layout](https://github.com/BrightID/BrightID/wiki/React-Native-Project-Layout)
 * [Flow Style Guide](https://github.com/BrightID/BrightID/wiki/Flow-Style-Guide)
