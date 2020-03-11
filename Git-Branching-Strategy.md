@@ -9,7 +9,7 @@ Contains code that will be ready in time for the next [release](#releases). Merg
 ### Feature Branches
 These are created for every new feature. Because multiple features may be worked on at the same time, each feature gets its own temporary branch. Feature branches are merged into [`dev`](#dev) when they are ready for testing and integration to be able to go out in the next [release](#releases). They should rebase onto `dev` after another branch is merged.
 ### Major Update Branches
-Major updates that may take longer than a single release cycle use temporary branches that work exactly like [feature branches](#feature-branches). They're merged into [`dev`](#dev) when they're ready for testing and integration into the next release.
+Major updates that may take longer than a single release cycle use temporary branches that work exactly like [feature branches](#feature-branches). They're merged into [`dev`](#dev) when they're ready for testing and integration into the next [release](#releases).
 ### Hotfix Branches
 These are created as needed. Because multiple hotfixes may be worked on at the same time but finish at different times and need different releases, each hotfix gets its own temporary branch. Hotfix branches are merged into [`master`](#master).
 #### Naming
