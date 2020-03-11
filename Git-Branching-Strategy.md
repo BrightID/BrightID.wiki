@@ -15,7 +15,7 @@ These are created as needed. Because multiple hotfixes may be worked on at the s
 #### Naming
 The name of a hotfix branch should begin with `hotfix-`
 ### Single Developer
-If a single developer works on a branch, it doesn't have to be pushed to origin to create a branch there. It can be merged into the appropriate branch locally and then pushed (or a [pull request](pull-requests) created).
+If a single developer works on a branch, it doesn't have to be pushed to origin. It can be merged into the appropriate branch locally and then pushed (or a [pull request](pull-requests) created).
 ## Releases
 ### Building and Tagging
 Releases are always built from the [`master`](#master) branch. Tags are created to coincide with every release build. 
