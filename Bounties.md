@@ -8,7 +8,7 @@ Issues in github have ["effort" labels](https://github.com/BrightID/BrightID/iss
 |5        |          80 |         200|
 |8        |         200 |         400|
 
-This is table is subject to change often.
+This is table is subject to frequent change.
 
 ## Priority
 Tasks are modified by priority. Issues in the [BrightID project board to-do column](https://github.com/BrightID/BrightID/projects/4#column-2172575) are in priority order. This means a task with a high priority could start with a higher bounty than a task with a lower priority for two tasks requiring equal effort. The bounty will always be between the "min" and "max" values above.
