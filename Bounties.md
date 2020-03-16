@@ -1,3 +1,5 @@
+## Payout Ranges
+Issues in github have "effort" labels. Those labels convert into payouts in [BrightID Subscriptions tokens](https://www.brightid.org/sponsorships) according to the following table.
 
 |Effort   |  Payout Min |  Payout Max|
 |---------|-------------|------------|
@@ -5,3 +7,10 @@
 |2        |          40 |          80|
 |5        |          80 |         200|
 |8        |         200 |         400|
+
+## Priority
+Tasks are modified by priority. Issues in the BrightID "project" board to-do column are in priority order. This means a task with a high priority could start with a higher bounty than a task with a lower priority for two tasks requiring equal effort. The bounty will always be between the "min" and "max" values above.
+
+## Increasing the payout
+Bounties should start near the low end of the range so that they can be increased if the completer does excellent work or has a quick turnaround.
+
