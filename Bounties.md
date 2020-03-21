@@ -5,7 +5,8 @@ Issues in github have ["effort" labels](https://github.com/BrightID/BrightID/iss
 |---------|-------------|------------|
 |1        |          10 |          40|
 |2        |          40 |          80|
-|5        |          80 |         200|
+|3        |          80 |         120|
+|5        |         120 |         200|
 |8        |         200 |         400|
 
 This is table is subject to frequent change.
