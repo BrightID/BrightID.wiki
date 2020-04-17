@@ -33,7 +33,7 @@ If you're using `ios`, run `react-native run-ios` in the terminal to launch the 
 1. Download [Xcode](https://developer.apple.com/xcode/)
 2. Make sure Xcode is set up with the command line tools
 3. Run the command `react-native run-ios`
-4. If you would like to use a different simulator, run the command `react-native --simulator "iPhone 6s"` or whichever simulator you would like 
+4. If you would like to use a different simulator, run the command `npx react-native --simulator "iPhone 6s"` or whichever simulator you would like 
 
 # Instructions for running on device
 
