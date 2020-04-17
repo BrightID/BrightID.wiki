@@ -17,7 +17,7 @@ You'll have to configure your local environment with xcode and / or android stud
 1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 2. Download [Android Studio](https://developer.android.com/studio/)
 3. Download and install [watchman](https://facebook.github.io/watchman/docs/install.html#download-for-windows-beta)
-    3a. You might have to start watchman manually with `watchman watch .` in the `BrightID` sub-directory of `BrightID`.
+3a. You might have to start watchman manually with `watchman watch .` in the `BrightID` sub-directory of `BrightID`.
 4. In the SDK manager, set up the emulator of your choice. If you do not have an emulator ready to use, download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 5. Import the `BrightID/android` directory into android studio or open an existing project
 6. Open `Android  Virtual Device Manager`
