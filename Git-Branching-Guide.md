@@ -1,3 +1,5 @@
+* _[`dev`](#dev) is the branch you will mostly contribute to.  If you're new, please check out [`dev`](#dev) to start working, and make PRs to the [`dev`](#dev) branch._
+
 ## Permanent Branches
 ### `Master`
 `Master` contains code tested and considered ready for the next scheduled [release](#releases).
