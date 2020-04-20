@@ -35,7 +35,19 @@ If you're using `ios`, run `react-native run-ios` in the terminal to launch the 
 3. `cd` into the ios folder, and run pod install
 4. Open `BrightID.xcworkspace`
 5. Open the `Copy Pods Resources` Tab
+
+[[/images/copy_pods_resources.png|copy pods resources]]
+
 6. Highlight all the `.tff` files under `Input Files` and `Output Files` and remove them.
+
+[[/images/tff_files_1.png|tff files one]]
+
+[[/images/tff_files_2.png|tff files two]]
+
+the final `Copy Pods Resources` Tab should look like this: 
+
+[[/images/final_resources.png|final resources]]
+
 7. In the terminal, `cd ..` into the main directory. 
 8. Run the command `npx react-native run-ios`
 9. If you would like to use a different simulator, run the command `npx react-native --simulator "iPhone 6s"` or whichever simulator you would like 
