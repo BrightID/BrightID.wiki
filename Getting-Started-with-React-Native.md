@@ -35,6 +35,7 @@ If you're using `ios`, run `react-native run-ios` in the terminal to launch the 
 3. `cd` into the ios folder, and run pod install
 4. Open `BrightID.xcworkspace`
 5. Open the `Copy Pods Resources` Tab
+
 6. Highlight all the `.tff` files and remove them.
 7. In the terminal, `cd ..` into the main directory. 
 8. Run the command `npx react-native run-ios`
