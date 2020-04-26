@@ -42,4 +42,4 @@ If a single developer works on a temporary branch, it doesn't have to be pushed 
 ### Building and Tagging
 Releases are always built from the [`master`](#master) branch. Tags are created to coincide with every release build. 
 ### Schedule
-The target release schedule is every two weeks for [BrightID](https://github.com/BrightID/BrightID) and for [BrightID-Node](https://github.com/BrightID/BrightID-Node) and other backend repos as needed to support BrightID.
+The target release schedule is every two weeks for [BrightID](https://github.com/BrightID/BrightID) and [BrightID-Node](https://github.com/BrightID/BrightID-Node) and other backend repos as needed to support BrightID.
