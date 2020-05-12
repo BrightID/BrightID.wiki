@@ -4,7 +4,7 @@
 * [Building BrightID with React Native](https://github.com/BrightID/BrightID/wiki/Getting-Started-with-React-Native)
 * [React Native Project Layout](https://github.com/BrightID/BrightID/wiki/React-Native-Project-Layout)
 * [Flow Style Guide](https://github.com/BrightID/BrightID/wiki/Flow-Style-Guide)
-* [End-to-end tests](https://github.com/BrightID/BrightID/wiki/End-to-end-tests-with-Detox)
+* [End-to-end tests](https://github.com/BrightID/BrightID/wiki/End-to-end-tests)
 ### UI Spec
 * [Full Spec](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec)
 * [Making a Connection](https://github.com/BrightID/BrightID/wiki/BrightID---Full-Mobile-Spec#making-a-connection)
