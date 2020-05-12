@@ -1,0 +1,70 @@
+BrightID mobile app is using the [Detox Framework](https://github.com/wix/detox) for end-2-end tests.
+
+# Running tests
+## Android
+1. Create detox build: `npm run build:detox:android`
+1. Start metro bundler in test configuration: `npm run start:detox`
+1. In another terminal, start detox test: `npm run test:android`. By default detox will try to launch an emulator named "Pixel_2_XL_API_28". See below for changing this.
+
+## iOS
+1. Create detox build: `npm run build:detox:ios`
+1. Start metro bundler in test configuration: `npm run start:detox`
+1. In another terminal, start detox test: `npm run test:ios`
+
+## How to...
+### take screenshots
+Add command line argument `--take-screenshots failing`. Detox will take a screenshot for each failing test and save it into the 'artifacts' directory.
+
+Example: `npm run test:android -- --take-screenshots failing`
+
+### run only certain tests
+Provide name of the test spec as last command line argument.
+
+Example: `npm run test:android -- home.spec`
+
+### use a different emulator
+Add command line argument `--device-name <emulator name>`.
+
+Example: `npm run test:android -- --device-name MyAVD_Name`
+
+# Testspecs
+- [x] Signup Screen
+  - [x] Edit Photo works
+  - [x] Edit Name works
+  - [x] brightId creation / navigation works
+- [x] Home Screen
+  - [x] actionsheet works
+  - [x] edit photo works
+  - [x] edit name works
+  - [x] connection button works
+- [x] New Connection Screen
+  - [ ] QR code is generated
+  - [ ] Share button exists
+  - [x] connection operation works (using fake connections, no real qrcode scanning)
+  - [x] Copy button exists
+- [x] Connections Screen
+  - [x] Connections are displayed
+  - [ ] Search connections
+  - [ ] Sort connections
+  - [x] Flag connection as duplicate/fake/deceased
+- [x] Groups Screen
+  - [x] Show "no groups" info screen
+  - [x] Create normal group
+  - [ ] Create primary group
+  - [x] Filter groups by groupname
+  - [ ] Filter groups by member name
+  - [x] Leave normal group
+  - [ ] Leave primary group
+  - [x] Invite button is available
+  - [ ] Invite connection to group
+- [ ] Apps Screen
+  - [ ] linking an app works
+  - [ ] deleting an app works
+- [ ] Notifications
+  - [ ] TODO test cases?
+- [ ] Deep linking
+  - [ ] TODO test cases?
+
+
+
+
