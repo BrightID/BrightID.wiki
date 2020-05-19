@@ -61,7 +61,10 @@ Example: `npm run test:android -- --device-name MyAVD_Name`
   - [ ] linking an app works
   - [ ] deleting an app works
 - [ ] Notifications
-  - [ ] TODO test cases?
+  - [ ] Being invited to a group
+  - [ ] Notification to choose trusted connections
+  - [ ] New notifications are displayed in the tabbar
+  - [ ] TODO more test cases?
 - [ ] Deep linking
   - [ ] TODO test cases?
 
