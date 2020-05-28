@@ -4,7 +4,7 @@
 ### `Master`
 `Master` contains tested code that has been [released](#releases) or is about to be released.
 #### Pull requests
-Commits to master should be done through a pull request from the [`dev` branch](#dev) or a [hotfix branch](#hotfix-branches).
+Commits to master should be done through a pull request from [`dev`](#dev) or a [hotfix branch](#hotfix-branches).
 
 ### `Dev`
 `Dev` contains code that will probably be ready in time for the next [release](#releases). `Dev` is for testing integrations from feature branches to see if they're ready to be released.
