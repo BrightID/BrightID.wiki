@@ -20,13 +20,13 @@ Commits that look like they won't be ready may need to be reverted to avoid inte
 Feature branches are created for every new feature. Because multiple features may be worked on at the same time, each feature gets its own temporary branch.
 
 * Feature branches are merged into [`dev`](#dev) when they are ready for testing and integration to be able to go out in the next [release](#releases).
-* Changes to `dev` can be pulled into a feature branch periodically to make the final merge of the feature branch smoother.
+* Changes to `dev` can be pulled into a feature branch periodically to make the final merge of the branch smoother.
 
 ### Large Update Branches
 Large updates that may take longer than a single release cycle use temporary branches that eventually merge into dev. 
 
 * Large Update branches merge into [`dev`](#dev) when they're ready for testing and integration into the next [release](#releases).
-* Changes to `dev` can be pulled into a large update branch periodically to make the final merge of the feature branch smoother.
+* Changes to `dev` can be pulled into a large update branch periodically to make the final merge of the branch smoother.
 
 ### Hotfix Branches
 Hotfix branches are created as needed. Because multiple hotfixes may be worked on at the same time but finish at different times and need different releases, each hotfix gets its own temporary branch.
