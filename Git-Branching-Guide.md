@@ -13,7 +13,7 @@ It doesn't matter whether a PR to master comes from a [feature branch](#feature-
 Commits that look like they won't be ready may need to be reverted to avoid interfering with other integration testing. Test deployments can be built from `dev`.
 
 * `Dev` merges into [`master`](#master).
-* [hotfix](#hotfix-branches) merge into `dev` after they've been merged into [`master`](#master).
+* [hotfixes](#hotfix-branches) merge into `dev` after they've been merged into [`master`](#master).
 
 ## Temporary Branches 
 ### Feature Branches
