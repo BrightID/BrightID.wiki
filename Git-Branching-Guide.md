@@ -14,6 +14,8 @@ Commits that look like they won't be ready may need to be reverted to avoid inte
 * `Dev` merges into [`master`](#master).
 * [hotfixes](#hotfix-branches) merge into `dev` after they've been merged into [`master`](#master).
 
+Because all changes to master come through `dev` or through [hotfixes](#hotfix-branches) that are then merged into `dev`, `dev` should never be behind `master` for long.
+
 ## Temporary Branches 
 ### Feature Branches
 Feature branches are created for every new feature. Because multiple features may be worked on at the same time, each feature gets its own temporary branch.
