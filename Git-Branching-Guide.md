@@ -6,7 +6,7 @@
 #### Pull requests
 Each commit to master should be done through a pull request so it can be reviewed before merging. A pull request should first be merged into [`dev`](#dev) for testing.
 ### `Dev`
-`Dev` contains code that we think will be ready in time for the next [release](#releases). `Dev` is for testing integrations from feature branches to see if they are ready to be released.
+`Dev` contains code that will probably be ready in time for the next [release](#releases). `Dev` is for testing integrations from feature branches to see if they're ready to be released.
 
 Commits that look like they won't be ready may need to be reverted to avoid interfering with other integration testing. Test deployments can be built from `dev`.
 
