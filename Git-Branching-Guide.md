@@ -5,8 +5,6 @@
 `Master` contains code tested and considered ready for the next scheduled [release](#releases).
 #### Pull requests
 Each commit to master should be done through a pull request so it can be reviewed before merging. A pull request should first be merged into [`dev`](#dev) for testing.
-
-It doesn't matter whether a PR to master comes from a [feature branch](#feature-branches) or the [`dev`](#dev) branch, but if it's from a feature branch, it has to also be merged into dev so it can be tested as part of the review.
 ### `Dev`
 `Dev` contains code that we think will be ready in time for the next [release](#releases). `Dev` is for testing integrations from feature branches to see if they are ready to be released.
 
