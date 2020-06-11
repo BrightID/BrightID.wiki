@@ -47,6 +47,8 @@ Example: `npm run test:android -- --device-name MyAVD_Name`
   - [ ] Search connections
   - [ ] Sort connections
   - [x] Flag connection as duplicate/fake/deceased
+  - [ ] "deleted" connections can be removed
+  - [ ] stale connections (waiting state > 2 minutes) can be removed
 - [x] Groups Screen
   - [x] Show "no groups" info screen
   - [x] Create normal group
