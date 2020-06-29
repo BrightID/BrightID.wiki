@@ -50,7 +50,7 @@ Pro:
 Con{_? - maybe not; see note_}:
  - Responders will not know if User A still accepts connection notifications. If they confirm the connection too late, the
    notification will be ignored by User A. They will have a "waiting" connection, that will change to "Error, please try again"
-   after 2 minutes. {_We could allow anyone who has the profile uuid to destroy the profile. In a group setting no one has a reason to attack this--we'd need ssl to prevent man-in-the-middle. On the mobile app, the creator would have the responsibility to destroy the profile when the number of connections or time limit is up._ --Adam}
+   after 2 minutes. {_We could allow anyone who has the profile uuid to delete the profile. In a group setting no one has a reason to attack this--we'd need ssl to prevent man-in-the-middle. On the mobile app, the creator would have the responsibility to delete the profile when the number of connections or time limit is up._ --Adam}
 
 ### Effectiveness of mitigation
 Limited. Assuming User A does not carefully review and confirm connections it depends if fake connection notifications come early (-> will be confirmed) or late (qrcode already exhausted).
