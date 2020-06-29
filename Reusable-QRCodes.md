@@ -3,7 +3,7 @@
  1. User A creates code
  1. Users B,C,...,N scan User A's code, see Connection Preview screen
  1. Users B,C,...,N confirm the connection with User A
- 1. User A gets N-1 notifications to connect with other participants
+ 1. User A gets N-1 notifications to connect with other participants  {_Shouldn't this and the next item be users A..N ? All users confirm all other users, right_ --Adam}
  1. User A does for each notification:
     - click on notification.
       -> Other users profile will be loaded, preview Connection screen opens
@@ -28,7 +28,7 @@ the QRCode outside of the zoom meeting. The more people are together in the meet
 In addition to the lifetime of profiles and notifications, limit the number of connections that can be made with User A's qrcode.
 ### How can this be implemented?
 #### Serverside:
-Profile server marks initiator profile as "expired" after X downloads.
+Profile server marks initiator profile as "expired" after X downloads. To have a expiration base
 
 Pro:
  - Users scanning the code can get a useful error message ("The QRCode is expired. Please ask User A to create a new qrcode")
@@ -47,10 +47,10 @@ Pro:
  - Lifetime/connection limit could be set or updated by User A on demand. (Still the serverside timeout on the profile server
    would be unchanged!)
 
-Con:
+Con{_? - maybe not; see note_}:
  - Responders will not know if User A still accepts connection notifications. If they confirm the connection too late, the
    notification will be ignored by User A. They will have a "waiting" connection, that will change to "Error, please try again"
-   after 2 minutes.
+   after 2 minutes. {_We could allow anyone who has the profile uuid to destroy the profile. In a group setting no one has a reason to attack this--we'd need https to prevent man-in-the-middle (which we should be using anyway). On the mobile app only the creator would have the responsibility to destroy the profile when the number of connections or time limit is up._ --Adam}
 
 ### Effectiveness of mitigation
 Limited. Assuming User A does not carefully review and confirm connections it depends if fake connection notifications come early (-> will be confirmed) or late (qrcode already exhausted).
