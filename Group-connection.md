@@ -2,9 +2,12 @@
 ### **This is still a DRAFT**
 ***
 
-**Goal:** Interconnect all participants of a meeting with each other
+**Goals:** 
+ - Interconnect all participants of a meeting with each other
+ - Have the same process work for 1:1 and group connections
 
-**Precondition:** Everybody has BrightID app installed.
+**Preconditions:**
+ - Everybody has BrightID app installed
 
 ## Sequence
 Meeting host starts the process by opening the "My Code" screen and showing his QR-Code. DeepLink can also be shared via chat to be available for people joining the meeting later.
@@ -20,6 +23,8 @@ All participants will scan the QRCode of host / click on the shared brightid:// 
 1. User dismisses success screen. "Connections" screen comes up as usual, with new connection to host on top.
 
 Now the app starts a background process to look for uploaded profiles of other participants.
+
+**Note:** If this is a 1:1 connection the sequence ends here - the background process will run, but never find another uploaded profile in the channel. It will just stop polling after 15 minutes whithout the user noticing.
 
 #### Connecting with other members
 Each profile found by the background process is added to an internal connection queue.
