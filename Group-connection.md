@@ -19,7 +19,7 @@ All participants will scan the QRCode of host / click on the shared brightid:// 
 1. Open "Scan code" screen and scan code of host
 1. "Preview connection" screen comes up
 1. participant confirms connection with host. 
-1. "Success screen" comes up.
+~~1. "Success screen" comes up.~~
 1. User dismisses success screen. "Connections" screen comes up as usual, with new connection to host on top.
 
 Now the app starts a background process to look for uploaded profiles of other participants.
