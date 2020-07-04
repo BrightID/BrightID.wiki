@@ -52,6 +52,6 @@ the final `Copy Pods Resources` Tab should look like this:
 8. Run the command `npx react-native run-ios`
 9. If you would like to use a different simulator, run the command `npx react-native --simulator "iPhone 6s"` or whichever simulator you would like 
 
-# Instructions for running on device
+# Running on a device
 
 If you'd like to try running on your own device, please try following these [instructions](https://facebook.github.io/react-native/docs/running-on-device#docsNav)
