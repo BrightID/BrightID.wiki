@@ -3,11 +3,11 @@ Issues in github have ["effort" labels](https://github.com/BrightID/BrightID/iss
 
 |Effort   |  Payout Min |  Payout Max|
 |---------|-------------|------------|
-|1        |          10 |          40|
-|2        |          40 |          80|
-|3        |          80 |         120|
-|5        |         120 |         200|
-|8        |         200 |         400|
+|1        |          5  |          10|
+|2        |          20 |          40|
+|3        |          40 |          60|
+|5        |          60 |         100|
+|8        |         100 |         200|
 
 This is table is subject to frequent change.
 
