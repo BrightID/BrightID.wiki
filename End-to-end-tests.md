@@ -27,6 +27,8 @@ Add command line argument `--device-name <emulator name>`.
 
 Example: `npm run test:android -- --device-name MyAVD_Name`
 
+For a full list of available command line options see https://github.com/wix/Detox/blob/master/docs/APIRef.DetoxCLI.md#test
+
 # Testspecs
 - [x] Signup Screen
   - [x] Edit Photo works
