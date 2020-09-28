@@ -38,10 +38,10 @@ Example: `npm run test:android -- --device-name MyAVD_Name`
   - [x] edit name works
   - [x] connection button works
 - [x] New Connection Screen
-  - [ ] QR code is generated
-  - [ ] Share button exists
+  - [x] Can toggle single<->multi code
   - [x] connection operation works (using fake connections, no real qrcode scanning)
   - [x] Copy button exists
+  - [x] Can navigate between scan code and show code screens
 - [x] Connections Screen
   - [x] Connections are displayed
   - [ ] Search connections
@@ -51,12 +51,10 @@ Example: `npm run test:android -- --device-name MyAVD_Name`
   - [ ] stale connections (waiting state > 2 minutes) can be removed
 - [x] Groups Screen
   - [x] Show "no groups" info screen
-  - [x] Create normal group
-  - [ ] Create primary group
+  - [x] Create group
   - [x] Filter groups by groupname
   - [ ] Filter groups by member name
-  - [x] Leave normal group
-  - [ ] Leave primary group
+  - [x] Leave group
   - [x] Invite button is available
   - [ ] Invite connection to group
 - [ ] Apps Screen
@@ -69,7 +67,12 @@ Example: `npm run test:android -- --device-name MyAVD_Name`
   - [ ] TODO more test cases?
 - [ ] Deep linking
   - [ ] TODO test cases?
-
-
-
-
+- [ ] Side menu
+  - [ ] Home link
+  - [ ] Achievements link
+  - [ ] Copy explorer code
+  - [ ] Edit profile
+  - [ ] Trusted Connections
+  - [ ] Contact us
+- [ ] Achievements
+  - [ ] Achievements get updated correctly
