@@ -36,6 +36,7 @@ Example: `npm run test:android -- --headless`
 For a full list of available command line options see https://github.com/wix/Detox/blob/master/docs/APIRef.DetoxCLI.md#test
 
 # Testspecs
+Overview of things to test. Checked items have a testcase already, tests for unchecked items need to be prepared.
 - [x] Signup Screen
   - [x] Edit Photo works
   - [x] Edit Name works
