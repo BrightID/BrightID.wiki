@@ -64,7 +64,9 @@ For a full list of available command line options see https://github.com/wix/Det
   - [ ] Filter groups by member name
   - [x] Leave group
   - [x] Invite button is available
-  - [ ] Invite connection to group
+  - [x] Invite connection to group
+  - [x] promote group member to admin
+  - [x] remove admin or regular user from group
 - [ ] Apps Screen
   - [ ] linking an app works
   - [ ] deleting an app works
