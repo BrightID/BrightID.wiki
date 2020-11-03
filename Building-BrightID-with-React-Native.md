@@ -40,11 +40,13 @@ and try again.
 If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
 
 1. Download [Xcode](https://developer.apple.com/xcode/)
-2. Make sure Xcode is set up with the command line tools
-3. `cd` into the ios folder, and run pod install
-4. In the terminal, `cd ..` into the main directory. 
-5. Run the command `npx react-native run-ios`
-6. If you would like to use a different simulator, run the command `npx react-native --simulator "iPhone 8 Plus"` or whichever simulator you would like 
+1. Make sure Xcode is set up with the command line tools
+1. Download and install [watchman](https://facebook.github.io/watchman/docs/install.html)
+    - You might have to start watchman manually with `watchman watch .` in the `BrightID` sub-directory of `BrightID`.
+1. `cd` into the ios folder, and run pod install
+1. In the terminal, `cd ..` into the main directory. 
+1. Run the command `npx react-native run-ios`
+1. If you would like to use a different simulator, run the command `npx react-native --simulator "iPhone 8 Plus"` or whichever simulator you would like 
 
 # Running on a device
 
