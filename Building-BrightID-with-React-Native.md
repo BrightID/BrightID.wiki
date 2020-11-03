@@ -26,6 +26,14 @@ You'll have to configure your local environment with xcode and / or android stud
 9. Run the command `npx react-native run-android --variant=debug --appIdSuffix 'debug'`
     - If the Metro Bundler shows `0.0%`, close the bundler and run the above command again.
 
+### Troubleshooting
+
+If the build fails to install, you may need to run
+`cd android`
+`./gradlew clean` (or `gradlew clean` on windows)
+and try again.
+
+
 ## Build instructions for iOS:
 
 If you're using `ios`, run `react-native run-ios` in the terminal to launch the app in a simulator. If you'd like to run it on your own device, be sure to use `BrightID.xcworkspace` so that Pods are included.
