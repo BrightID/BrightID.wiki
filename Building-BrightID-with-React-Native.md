@@ -20,7 +20,7 @@ You'll have to configure your local environment with xcode and / or android stud
     - You might have to start watchman manually with `watchman watch .` in the `BrightID` sub-directory of `BrightID`.
 1. In the SDK manager, set up the emulator of your choice. If you do not have an emulator ready to use, download `Android SDK Platform 26`, `Sources for Android 26`, and `Google API Intel x86 Atom_64 System Image`, and under the `sdk tools tab`, download `26.0.3`. Make sure to check `Show Package Details`
 1. Import the `BrightID/android` directory into android studio or open an existing project
-1. Rename the file `BrightID/android/app/google-services.json` to `BrightID/android/app/google-services`
+1. Rename the file `BrightID/android/app/google-services.json-dev` to `BrightID/android/app/google-services`
 1. Open `Android  Virtual Device Manager`
 1. Create a new virtual device (with the `x86 Nougat 26` if this is your first emulator)
 1. Launch an emulator running `API 26` or the API of your choice
