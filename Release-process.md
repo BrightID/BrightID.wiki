@@ -3,7 +3,7 @@ General development should happen in branches as described in [Git Branching Gui
 # Preparation
 
 ## Set app version
-Update the version string in `package.json` and 
+Update the version string in `package.json`.
 
 ## Testing
 Before releasing anything, you need to make sure that tests pass:
