@@ -31,9 +31,4 @@ Login to the google play store console. Select the BrightID app. Select `Product
 Update the app version in xcode to match what's displayed in `package.json`. Make sure that the node_modules folder is up to date. In the ios folder, run `pod install`. In xcode, select a generic device, and then archive the app. Upload the build to testflight. Log into https://itunesconnect.apple.com/. Select MyApps, BrightID, Testflight. Make sure that the export compliance is setup. Select App Store, create a new version, and write the release notes.
 
 ## Tagging
-Only when tests and release builds completed successfully, you should create the release tag in git.
-
-
-
-## Production
-
+Only when tests, and either google play store, app store, or code-push updates have completed successfully, you should create the release tag in git.
