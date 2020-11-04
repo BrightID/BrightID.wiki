@@ -19,14 +19,21 @@ Do a smoketest of the release build on an emulator or real device. (Should use r
 Code changes that do not required changes to native libraries can be published via code push. Execute the following appcenter commands:
 * Android: `appcenter codepush release-react -a BrightID/BrightID-ios -d Staging`
 * iOS: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
-After we have verified that the app is working on staging, you should login to https://appcenter.ms and promote the latest `Staging` update to `Production`.
+
+After we have verified that the app is working on staging, you should login to https://appcenter.ms and promote the latest release from `Staging` to `Production`.
+
+### Google play store
+To create a new release for android, in `android/app/build.gradle`, you must incrementally bump the `versionCode`, and change the `versionName` to be the same as what's displayed in `package.json`. Make sure that the `node_modules` folder is up to date. In the android folder, run the following command: `./gradlew clean && ./gradlew bundleRelease`. You can find the release here : `android/app/build/outputs/apk/release/app-release.apk`. 
+
+Login to the google play store console. Select the BrightID app. Select `Production` under `Release` in the side menu. Select `create new release`. Drag the `app-release.apk` under `App bundles and APKs`. Write the release notes. Save. Then review and submit release
+
+### App Store
+Update the app version in xcode to match what's displayed in `package.json`. Make sure that the node_modules folder is up to date. In the ios folder, run `pod install`. In xcode, select a generic device, and then archive the app. Upload the build to testflight. Log into https://itunesconnect.apple.com/. Select MyApps, BrightID, Testflight. Make sure that the export compliance is setup. Select App Store, create a new version, and write the release notes.
 
 ## Tagging
 Only when tests and release builds completed successfully, you should create the release tag in git.
 
-# Releasing
-## Staging/testflight
-TODO: Describe how to release changes to a limited number of betatesters on iOS and Android
+
 
 ## Production
 
