@@ -1,5 +1,6 @@
 ### Development
 * [Bounties](https://github.com/BrightID/BrightID/wiki/Bounties)
+* [Translations](https://github.com/BrightID/BrightID/wiki/Translations-(i18n))
 * [Git Branching Guide](https://github.com/BrightID/BrightID/wiki/Git-Branching-Guide)
 * [Building BrightID with React Native](https://github.com/BrightID/BrightID/wiki/Building-BrightID-with-React-Native)
 * [Release process](https://github.com/BrightID/BrightID/wiki/Release-process)
