@@ -1,5 +1,3 @@
-# Overview
-
 # Recipes
 
 ## Adding a new string to the application
