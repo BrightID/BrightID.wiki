@@ -17,8 +17,8 @@ Do a smoketest of the release build on an emulator or real device. (Should use r
 # Releasing
 ### CodePush
 Code changes that do not required changes to native libraries can be published via code push. Execute the following appcenter commands:
-* Android: `appcenter codepush release-react -a BrightID/BrightID-ios -d Staging`
-* iOS: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
+* iOS: `appcenter codepush release-react -a BrightID/BrightID-ios -d Staging`
+* Android: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
 
 After we have verified that the app is working on staging, you should login to https://appcenter.ms and promote the latest release from `Staging` to `Production`.
 
