@@ -1,41 +1,46 @@
+Translations are managed through weblate at https://hosted.weblate.org/projects/brightid/.
+
 # Recipes
 
-## Adding a new string to the application
-#### Create the string constant and actual string in translations/english.json.
-Example: `"signup.text.whatsYouName": "What do your friends know you by?"`
-
-With variables: `"qrcode.text.pendingConnections": "You have {{count}} pending connection"`
-
-#### Use the new string in the application
-Use the translation function `t` to provide the string constant and optional variables. 
-
-Example (using hooks):
-```  
-import { useTranslation } from 'react-i18next';
-[...]
-const { t } = useTranslation();
-[...]
-<Text style={styles.infoBottomText}>
-  {t('qrcode.text.pendingConnections', {count: pendingConnectionSizeForChannel})}
-</Text>
-```
-
-## Add new strings to existing translations
-A newly added string is only available in english. To add translations of the new string in other languages do:
-1. Copy the corresponding line from `translations/english.json` to the target language file (e.g. `translations/french.json`)
-1. Replace the english string with translation. Make sure to *not* change variable names like `{{count}}`!
+## Add new strings
+1. Add new string to application using the `t('<translation key>', '<default english value>')'` method.
+   
+   **Important:** Don't use underscores ("_") in translation keys. They are reserved for defining plural 
+   variant of keys. 
+1. Execute `i18next`. This will scan all source files and add new keys to the english translation 
+   file (`locales/en/translation.json`). It will also set the default english value you supplied to the 
+   `t()` function.
+1. Once the updated english translation.json is merged to the DEV branch it will be picked up by weblate and is ready to be translated there.
+1. When translations are added/modified in weblate, a PR against DEV will be created automatically. 
 
 ## Adding a new language
-To add e.g. spanish translations:
-1. copy `translations/english.json` to `translations/spanish.json`
-1. translate strings in `translations/spanish.json`
-1. Add the new translation to `i18n.js`:
-    1. import the new translation file:  
-     `import * as spanishTranslation from './translations/spanish.json';`
-    1. add imported translations to `translations` array:  
-`
-es: {
-    translation: frenchTranslation
-}
-`
+### Create new translation file
+New languages should be added via weblate. Just start a translation of a new language there and the next Webplate PR will
+include the new translation file.
+### Activate translation in app
+When you are satisfied with the quality of the new translation you can activate it in the app by importing and adding it to the
+`translations` array in https://github.com/BrightID/BrightID/blob/master/BrightID/i18n.js:
+```js
+const translations = {
+  de: {
+    translation: germanTranslation,
+  },
+  en: {
+    translation: englishTranslation,
+  },
+  fr: {
+    translation: frenchTranslation,
+  },
+  es: {
+    translation: spanishTranslation,
+  },
+};
+```
 
+# Notes
+- To prevent merge conflicts in the translation files you should avoid editing a translation.json by hand. Ideally translation files should be changed only 
+  - by running i18next locally (this will update only the english translation.json)
+  - by Pull Requests from weblate
+If you do a local change to a translation file and commit this to DEV, weblate will try to integrate this change.
+
+   Weblate **will** pickup manual changes in translation files, but it is not the recommended workflow.
