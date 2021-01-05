@@ -7,6 +7,9 @@ Translations are managed through weblate at https://hosted.weblate.org/projects/
    
    **Important:** Don't use underscores ("_") in translation keys. They are reserved for defining plural 
    variant of keys. 
+
+   **Important:** Don't use expressions for translation keys. This will work at runtime, but the i18next parser can not evaluate
+   these expressions and fail to add the new keys to the translation files.
 1. Execute `i18next`. This will scan all source files and add new keys to the english translation 
    file (`locales/en/translation.json`). It will also set the default english value you supplied to the 
    `t()` function.
