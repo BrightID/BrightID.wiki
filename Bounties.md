@@ -1,13 +1,13 @@
 ## Payout Ranges
-Issues in github have ["effort" labels](https://github.com/BrightID/BrightID/issues?q=label%3A%22effort%3A+1%22+). Those labels convert into payouts in [BrightID Subscriptions tokens](https://www.brightid.org/sponsorships) according to the following table.
+Issues in github have ["effort" labels](https://github.com/BrightID/BrightID/issues?q=label%3A%22effort%3A+1%22+). Those labels convert into payouts in [BrightID Subscriptions tokens](https://info.uniswap.org/token/0x61ceac48136d6782dbd83c09f51e23514d12470a) according to the following table.
 
 |Effort   |  Payout Min |  Payout Max|
 |---------|-------------|------------|
-|1        |          5  |          20|
-|2        |          20 |          40|
-|3        |          40 |          60|
-|5        |          60 |         100|
-|8        |         100 |         200|
+|1        |           1 |           5|
+|2        |           5 |          15|
+|3        |          15 |          25|
+|5        |          25 |          40|
+|8        |          40 |          80|
 
 This is table is subject to frequent change.
 
