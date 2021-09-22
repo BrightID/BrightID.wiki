@@ -1,1 +1,1 @@
-####copyright.2021  [brightId](https://brightid.org)#############
+####################copyright.2021  [brightId](https://brightid.org)#################################
