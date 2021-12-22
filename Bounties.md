@@ -1,0 +1,1 @@
+[This view](https://github.com/orgs/BrightID/projects/2?card_filter_query=label%3A%22bounty+%F0%9F%92%8E%22) will show all issues across all [BrightID repos](https://github.com/BrightID) that have bounties assigned.
