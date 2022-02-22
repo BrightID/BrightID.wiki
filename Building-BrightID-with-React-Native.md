@@ -24,6 +24,7 @@ You'll have to configure your local environment with xcode and / or android stud
 1. Open `Android  Virtual Device Manager`
 1. Create a new virtual device (with the `x86 Nougat 26` if this is your first emulator)
 1. Launch an emulator running `API 26` or the API of your choice
+1. If building for development or test, rename `android/app/google-services.json-dev` to `google-services.json`
 1. Run the command `npx react-native run-android --variant=debug --appIdSuffix 'debug'`
     - If the Metro Bundler shows `0.0%`, close the bundler and run the above command again.
 
