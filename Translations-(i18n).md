@@ -3,6 +3,7 @@ Translations are managed through weblate at https://hosted.weblate.org/projects/
 # Recipes
 
 ## Add new strings
+**Precondition:** Install i18next-parser (npm add --global i18next-parser`)
 1. Add new string to application using the `t('<translation key>', '<default english value>')'` method.
    
    **Important:** Don't use underscores ("_") in translation keys. They are reserved for defining plural 
