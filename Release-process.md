@@ -16,11 +16,14 @@ Do a smoketest of the release build on an emulator or real device. (Should use r
 
 # Releasing
 ### CodePush
-Code changes that do not required changes to native libraries can be published via code push. Execute the following appcenter commands:
-* iOS: `appcenter codepush release-react -a BrightID/BrightID-ios -d Staging`
-* Android: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
+Code changes that do not required changes to native libraries can be published via [Appcenter codepush](https://appcenter.ms). We have a github action set up that automatically releases iOS and Android builds to the codepush Staging deployment. It is triggered by any push to master branch. By default these automated releases are set to "disabled" and "not mandatory".
 
 After we have verified that the app is working on staging, you should login to https://appcenter.ms and promote the latest release from `Staging` to `Production`.
+
+#### Manual releasing to codepush:
+Execute the following appcenter commands:
+* iOS: `appcenter codepush release-react -a BrightID/BrightID-ios -d Staging`
+* Android: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
 
 ### Google play store
 To create a new release for android, in `android/app/build.gradle`, you must incrementally bump the `versionCode`, and change the `versionName` to be the same as what's displayed in `package.json`. Make sure that the `node_modules` folder is up to date. In the android folder, run the following command: `./gradlew clean && ./gradlew bundleRelease`. You can find the release here : `android/app/build/outputs/apk/release/app-release.apk`. 
