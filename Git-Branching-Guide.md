@@ -33,8 +33,8 @@ Large updates that may take longer than a single release cycle use temporary bra
 Hotfix branches are created as needed. Because multiple hotfixes may be worked on at the same time but finish at different times and need different releases, each hotfix gets its own temporary branch.
 
 * Hotfix branches are merged into [`master`](#master) using a [pull request](#pull-requests).
-* Hotfix branches are then merged in [`dev`](#dev) to bring it up-to-date.
-* Hotfix branches should be deleted after being merged into both [`master`](#master) and [`dev`](#dev).
+* [`master`](#master) is then merged in [`dev`](#dev) to bring it up-to-date.
+* Hotfix branches should be deleted after being merged.
 
 #### Naming
 The name of a hotfix branch should begin with `hotfix`
