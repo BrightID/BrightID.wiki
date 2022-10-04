@@ -12,7 +12,7 @@ Commits to master should be done through a pull request from [`dev`](#dev) or a 
 Commits that look like they won't be ready may need to be reverted to avoid interfering with other integration testing. Test deployments can be built from `dev`.
 
 * `Dev` merges into [`master`](#master).
-* [hotfixes](#hotfix-branches) merge into `dev` after they've been merged into [`master`](#master).
+* [`master`](#master) merges into `dev` after [hotfixes](#hotfix-branches).
 
 Because all commits to master come through `dev` or through [hotfixes](#hotfix-branches) that are then merged into `dev`, `dev` should never be behind `master` for long.
 
