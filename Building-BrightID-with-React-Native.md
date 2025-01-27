@@ -1,6 +1,6 @@
 # Local environment setup
 
-You'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. **Contrary to the instructions, JDK 8 is the only one that works.**
+You'll have to configure your local environment with xcode and / or android studio. Instructions can be found [here](https://facebook.github.io/react-native/docs/getting-started.html) under the 'building projects with native code' tab. 
 
 ## Install build tools
 
@@ -14,7 +14,7 @@ You'll have to configure your local environment with xcode and / or android stud
 # Build
 ## Build instructions for android (if you haven't already set up your work environment):
 
-1. Download [jdk-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. Download jdk-11
 1. Download [Android Studio](https://developer.android.com/studio/)
 1. Download and install [watchman](https://facebook.github.io/watchman/docs/install.html#download-for-windows-beta)
     - You might have to start watchman manually with `watchman watch .` in the `BrightID` sub-directory of `BrightID`.
