@@ -26,9 +26,19 @@ Execute the following appcenter commands:
 * Android: `appcenter codepush release-react -a BrightID/BrightID-android -d Staging`
 
 ### Google play store
-To create a new release for android, in `android/app/build.gradle`, you must incrementally bump the `versionCode`, and change the `versionName` to be the same as what's displayed in `package.json`. Make sure that the `node_modules` folder is up to date. In the android folder, run the following command: `./gradlew clean && ./gradlew bundleRelease`. You can find the release here : `android/app/build/outputs/apk/release/app-release.apk`. 
+Android Staging and Release builds are created by the `Build Android` workflow.
+To get the latest build go to Actions, select `Build Android` workflow and filter on branch `master`. (Direct link: https://github.com/BrightID/BrightID/actions/workflows/build_android.yml?query=branch%3Amaster)
 
-Login to the google play store console. Select the BrightID app. Select `Production` under `Release` in the side menu. Select `create new release`. Drag the `app-release.apk` under `App bundles and APKs`. Write the release notes. Save. Then review and submit release
+Click on the desired commit and look for build Artifacts.
+
+Download `brightId-release.aab`
+
+Login to the google play store console. Select the BrightID app. Select `Production` under `Release` in the side menu. Select `create new release`. Drag the `app-release.aab` under `App bundles and APKs`. Write the release notes. Save. Then review and submit release.
+
+#### Manual build (not recommended for release through appstore)
+To create a new release for android manually:
+in `android/app/build.gradle`, you must incrementally bump the `versionCode`, and change the `versionName` to be the same as what's displayed in `package.json`. Make sure that the `node_modules` folder is up to date. In the android folder, run the following command: `./gradlew clean && ./gradlew bundleRelease`. You can find the release here: `android/app/build/outputs/apk/release/`. 
+
 
 ### App Store
 Update the app version in xcode to match what's displayed in `package.json`. Make sure that the node_modules folder is up to date. In the ios folder, run `pod install`. In xcode, select a generic device, and then archive the app. Upload the build to testflight. Log into https://itunesconnect.apple.com/. Select MyApps, BrightID, Testflight. Make sure that the export compliance is setup. Select App Store, create a new version, and write the release notes.
