@@ -41,7 +41,16 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
 
 
 ### App Store
-Make sure that the node_modules folder is up to date. In the ios folder, run `pod install`. To open the project in xcode (on Mac), click on the `BrightID.xcodeproj` file in the `BrightID/ios` directory. In xcode, select a generic device, and then archive the app. Upload the build to testflight. Log into https://itunesconnect.apple.com/. Select MyApps, BrightID, Testflight. Make sure that the export compliance is setup. Select App Store, create a new version, and write the release notes.
+1. Make sure that the node_modules folder is up to date.
+1. In the ios folder, run `pod install`.
+1. Open the project in xcode  
+  a. Click on the `BrightID.xcodeproj` file in the `BrightID/ios` directory.  
+1. In xcode, select a generic device, and then archive the app.
+1. Upload the build to testflight.  
+  a. Log into https://itunesconnect.apple.com/.  
+  b. Select MyApps, BrightID, Testflight.  
+  c. Make sure that the export compliance is setup.  
+  d. Select App Store, create a new version, and write the release notes.  
 
 ## Tagging
 Only when tests, and either google play store, app store, or code-push updates have completed successfully, you should create the release tag in git.
