@@ -48,8 +48,10 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   a. Click on the `BrightID.xcworkspace` file in the `BrightID/ios` directory.  
 1. In xcode, select a generic device  
   a. Product > Destination > Build > Any Ios device
-1. Archive the app
+1. Archive the app  
   a. Product > Archive
+  b. Fix error: edit `hash.hpp` and replace `unary_function` with `__unary_function`
+  c. Fix error: help xcode find the node binary: `sudo ln -s $(which node) /usr/local/bin/node`
 1. Upload the build to testflight.  
   a. Log into https://itunesconnect.apple.com/.  
   b. Select MyApps, BrightID, Testflight.  
