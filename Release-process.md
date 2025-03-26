@@ -45,8 +45,11 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
 1. In the ios folder, run `pod install`.  
   a. If there are errors, try `sudo xcode-select --switch /Applications/Xcode.app`
 1. Open the project in xcode  
-  a. Click on the `BrightID.xcodeproj` file in the `BrightID/ios` directory.  
-1. In xcode, select a generic device, and then archive the app.
+  a. Click on the `BrightID.xcworkspace` file in the `BrightID/ios` directory.  
+1. In xcode, select a generic device  
+  a. Product > Destination > Build > Any Ios device
+1. Archive the app
+  a. Product > Archive
 1. Upload the build to testflight.  
   a. Log into https://itunesconnect.apple.com/.  
   b. Select MyApps, BrightID, Testflight.  
