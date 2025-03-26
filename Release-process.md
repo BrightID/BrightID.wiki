@@ -42,7 +42,8 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
 
 ### App Store
 1. Make sure that the node_modules folder is up to date.
-1. In the ios folder, run `pod install`.
+1. In the ios folder, run `pod install`.  
+  a. If there are errors, try `sudo xcode-select --switch /Applications/Xcode.app`
 1. Open the project in xcode  
   a. Click on the `BrightID.xcodeproj` file in the `BrightID/ios` directory.  
 1. In xcode, select a generic device, and then archive the app.
