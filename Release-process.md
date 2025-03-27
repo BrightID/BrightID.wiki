@@ -48,15 +48,11 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   a. Click on the `BrightID.xcworkspace` file in the `BrightID/ios` directory.  
 1. In xcode, select a generic device  
   a. Product > Destination > Build > Any Ios device
-1. Stop metro bundler from starting during archive release  
-  a. Go to BrightID.xcodeproj > Build Phases > Start Packager > Shell
-  b. Change the line `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" ] ; then` to `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" && "$CONFIGURATION" == "Debug" ] ; then`
-1. Archive   
+1. Archive  
   a. Product > Archive  
   b. Fix error: edit `hash.hpp` and replace `unary_function` with `__unary_function`  
   c. Fix error: help xcode find the node binary: `sudo ln -s $(which node) /usr/local/bin/node`  
   d. Fix error: `Sandbox: find deny`: BrightID.xcodeproj > Build Settings > All > Build Options > User Script Sandboxing > **No**  
-  e. Fix error: `error:0308010C:digital envelope routines::unsupported`: BrightID.xcodeproj > Build Phases > Bundle... > Shell > before `../node_modules/react-native/scripts/react-native-xcode.sh` insert the line `export NODE_OPTIONS=--openssl-legacy-provider`
 1. Validate  
   a. Under "BrightID" "Products" "Archives," you should see the new archive. It may open automatically after the archive step. On the right side there is a "Validate App" button which looks greyed out, but click it anyway.
 1. Upload to App Store Connect.  
