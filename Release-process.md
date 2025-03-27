@@ -55,7 +55,8 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   a. Product > Archive  
   b. Fix error: edit `hash.hpp` and replace `unary_function` with `__unary_function`  
   c. Fix error: help xcode find the node binary: `sudo ln -s $(which node) /usr/local/bin/node`  
-  d. Fix error: `Sandbox: find deny`: BrightID.xcodeproj > Build Settings > All > Build Options > User Script Sandboxing > **No**
+  d. Fix error: `Sandbox: find deny`: BrightID.xcodeproj > Build Settings > All > Build Options > User Script Sandboxing > **No**  
+  e. Fix error: `error:0308010C:digital envelope routines::unsupported`: BrightID.xcodeproj > Build Phases > Bundle... > Shell > before `../node_modules/react-native/scripts/react-native-xcode.sh` insert the line `export NODE_OPTIONS=--openssl-legacy-provider`  
 1. Upload the build to testflight.  
   a. Log into https://itunesconnect.apple.com/.  
   b. Select MyApps, BrightID, Testflight.  
