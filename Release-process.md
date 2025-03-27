@@ -56,7 +56,7 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
 1. Validate  
   a. Under "BrightID" "Products" "Archives," you should see the new archive. It may open automatically after the archive step. On the right side there is a "Validate App" button which looks greyed out, but click it anyway.
 1. Upload to App Store Connect.  
-  a. Under "BrightID" "Products" "Archives," click the "Distribute App" button on the far right side above "Validate App"   
+  a. Under "BrightID" "Products" "Archives," click the "Distribute App" button on the far right side   
   b. Select "App Store Connect."  
   c. Click the arrow button next to "Show in App Store Connect" to continue submitting the app to the store.
 1. Submit App  
