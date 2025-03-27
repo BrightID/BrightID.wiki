@@ -50,7 +50,7 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   a. Product > Destination > Build > Any Ios device
 1. Stop metro bundler from starting during archive release  
   a. Go to BrightID.xcodeproj > Build Phases > Start Packager > Shell
-  b. Change the line `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" ] ; then` to `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" && "$CONFIGURATION == "Debug" ] ; then`
+  b. Change the line `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" ] ; then` to `if [ -z "${RCT_NO_LAUNCH_PACKAGER+xxx}" && "$CONFIGURATION" == "Debug" ] ; then`
 1. Archive the app  
   a. Product > Archive  
   b. Fix error: edit `hash.hpp` and replace `unary_function` with `__unary_function`  
