@@ -65,9 +65,11 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   c. Enter the new version number.  
   d. In the submission form, go to "Build" and add the build you uploaded in the previous step.    
   e. If there is a "missing compliance" warning next to the build, click it and answer the questions. If asked about encryption, answer that we use standard public encryption libraries. If asked about France, answer that we don't offer our app in France.  
-  f. Fill out the rest of the review form.  
-  g. Click the "Save" button.  
-  h. Click the "Add for Review" button.  
+  f. Fill out "what's new" with details about the release.  
+  g. Underneath "Notes" there is a section called "Attachments." Upload and attach the following image of a QR code. ![Screenshot 2025-03-26 at 9 37 57 PM](https://github.com/user-attachments/assets/11b6a882-092d-4999-9a97-f67b0f50fe3e)  
+  h. Fill out the rest of the review form.  
+  i. Click the "Save" button.  
+  j. Click the "Add for Review" button.  
 
 ## Tagging
 Only when tests, and either google play store, app store, or code-push updates have completed successfully, you should create the release tag in git.
