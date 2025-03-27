@@ -40,7 +40,7 @@ To create a new release for android manually:
 in `android/app/build.gradle`, you must incrementally bump the `versionCode`, and change the `versionName` to be the same as what's displayed in `package.json`. Make sure that the `node_modules` folder is up to date. In the android folder, run the following command: `./gradlew clean && ./gradlew bundleRelease`. You can find the release here: `android/app/build/outputs/apk/release/`. 
 
 
-### App Store
+### Apple App Store
 1. Make sure that the node_modules folder is up to date.
 1. In the ios folder, run `pod install`.  
   a. If there are errors, try `sudo xcode-select --switch /Applications/Xcode.app`
@@ -62,7 +62,16 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
 1. Upload to App Store Connect.  
   a. Under "BrightID" "Products" "Archives," click the "Distribute App" button on the far right side above "Validate App"   
   b. Select "App Store Connect."  
-  c. Click the arrow button next to "Show in App Store Connect" to continue releasing the app to the store.  
+  c. Click the arrow button next to "Show in App Store Connect" to continue submitting the app to the store.
+1. Submit App  
+  a. Click on Apps > BrightId  
+  b. Click on the plus icon on the left side under "iOS App."  
+  c. Enter the new version number.  
+  d. In the submission form, go to "Build" and add the build you uploaded in the previous step.    
+  e. If there is a "missing compliance" warning next to the build click it and answer the questions.  
+  f. Fill out the rest of the review form.  
+  g. Click the "Save" button.  
+  h. Click the "Add for Review" button.  
 
 ## Tagging
 Only when tests, and either google play store, app store, or code-push updates have completed successfully, you should create the release tag in git.
