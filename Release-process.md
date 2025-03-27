@@ -64,7 +64,7 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   b. Click on the plus icon on the left side under "iOS App."  
   c. Enter the new version number.  
   d. In the submission form, go to "Build" and add the build you uploaded in the previous step.    
-  e. If there is a "missing compliance" warning next to the build click it and answer the questions.  
+  e. If there is a "missing compliance" warning next to the build, click it and answer the questions.  
   f. Fill out the rest of the review form.  
   g. Click the "Save" button.  
   h. Click the "Add for Review" button.  
