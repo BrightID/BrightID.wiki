@@ -56,12 +56,13 @@ in `android/app/build.gradle`, you must incrementally bump the `versionCode`, an
   b. Fix error: edit `hash.hpp` and replace `unary_function` with `__unary_function`  
   c. Fix error: help xcode find the node binary: `sudo ln -s $(which node) /usr/local/bin/node`  
   d. Fix error: `Sandbox: find deny`: BrightID.xcodeproj > Build Settings > All > Build Options > User Script Sandboxing > **No**  
-  e. Fix error: `error:0308010C:digital envelope routines::unsupported`: BrightID.xcodeproj > Build Phases > Bundle... > Shell > before `../node_modules/react-native/scripts/react-native-xcode.sh` insert the line `export NODE_OPTIONS=--openssl-legacy-provider`  
-1. Upload the build to testflight.  
-  a. Log into https://itunesconnect.apple.com/.  
-  b. Select MyApps, BrightID, Testflight.  
-  c. Make sure that the export compliance is setup.  
-  d. Select App Store, create a new version, and write the release notes.  
+  e. Fix error: `error:0308010C:digital envelope routines::unsupported`: BrightID.xcodeproj > Build Phases > Bundle... > Shell > before `../node_modules/react-native/scripts/react-native-xcode.sh` insert the line `export NODE_OPTIONS=--openssl-legacy-provider`
+1. Validate the app  
+  a. Under "BrightID" "Products" "Archives," you should see the new archive. It may open automatically after the archive step. On the right side there is a "Validate App" button which looks greyed out, but click it anyway.
+1. Upload to App Store Connect.  
+  a. Under "BrightID" "Products" "Archives," click the "Distribute App" button on the far right side above "Validate App" 
+  b. Select "App Store Connect."    
+  c. Click the arrow button next to "Show in App Store Connect" to continue releasing the app to the store.  
 
 ## Tagging
 Only when tests, and either google play store, app store, or code-push updates have completed successfully, you should create the release tag in git.
